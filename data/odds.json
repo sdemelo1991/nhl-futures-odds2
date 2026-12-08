@@ -3,11 +3,11 @@
     "Colorado Avalanche": {
       "fanduel": {
         "line": 111.5,
-        "over": -111,
-        "under": -115
+        "over": -118,
+        "under": -108
       },
       "betonline": {
-        "line": 110.5,
+        "line": 111.5,
         "over": -115,
         "under": -115
       },
@@ -23,6 +23,16 @@
       },
       "draftkings": {
         "line": 106.5,
+        "over": -115,
+        "under": -115
+      },
+      "kambi": {
+        "line": 110.5,
+        "over": -118,
+        "under": -106
+      },
+      "betmgm": {
+        "line": 111.5,
         "over": -115,
         "under": -115
       }
@@ -45,8 +55,8 @@
       },
       "fanduel": {
         "line": 91.5,
-        "over": -122,
-        "under": -104
+        "over": -113,
+        "under": -113
       },
       "draftkings": {
         "line": 97.5,
@@ -60,8 +70,8 @@
       },
       "betmgm": {
         "line": 92.5,
-        "over": -105,
-        "under": -125
+        "over": -110,
+        "under": -120
       }
     },
     "Calgary Flames": {
@@ -104,8 +114,8 @@
     "Los Angeles Kings": {
       "fanduel": {
         "line": 90.5,
-        "over": -118,
-        "under": -108
+        "over": -113,
+        "under": -113
       },
       "betonline": {
         "line": 91.5,
@@ -178,8 +188,8 @@
     "San Jose Sharks": {
       "fanduel": {
         "line": 78.5,
-        "over": -108,
-        "under": -118
+        "over": -115,
+        "under": -111
       },
       "betonline": {
         "line": 79.5,
@@ -208,15 +218,15 @@
       },
       "betmgm": {
         "line": 79.5,
-        "over": -105,
-        "under": -125
+        "over": -115,
+        "under": -115
       }
     },
     "Pittsburgh Penguins": {
       "fanduel": {
         "line": 79.5,
-        "over": -122,
-        "under": -104
+        "over": -125,
+        "under": -102
       },
       "betonline": {
         "line": 81.5,
@@ -252,8 +262,8 @@
     "Minnesota Wild": {
       "fanduel": {
         "line": 115.5,
-        "over": -108,
-        "under": -118
+        "over": -102,
+        "under": -125
       },
       "betonline": {
         "line": 113.5,
@@ -288,9 +298,9 @@
     },
     "Tampa Bay Lightning": {
       "betonline": {
-        "line": 107.5,
-        "over": -110,
-        "under": -120
+        "line": 106.5,
+        "over": -130,
+        "under": 100
       },
       "caesars": {
         "line": 108.5,
@@ -309,8 +319,18 @@
       },
       "fanduel": {
         "line": 106.5,
-        "over": -106,
-        "under": -120
+        "over": -111,
+        "under": -115
+      },
+      "kambi": {
+        "line": 106.5,
+        "over": -125,
+        "under": 100
+      },
+      "betmgm": {
+        "line": 106.5,
+        "over": -120,
+        "under": -110
       }
     },
     "St. Louis Blues": {
@@ -330,9 +350,9 @@
         "under": -105
       },
       "fanduel": {
-        "line": 94.5,
-        "over": -108,
-        "under": -118
+        "line": 95.5,
+        "over": 100,
+        "under": -128
       },
       "draftkings": {
         "line": 88.5,
@@ -341,8 +361,8 @@
       },
       "betmgm": {
         "line": 93.5,
-        "over": -130,
-        "under": 100
+        "over": -125,
+        "under": -105
       },
       "kambi": {
         "line": 92.5,
@@ -353,8 +373,8 @@
     "Seattle Kraken": {
       "fanduel": {
         "line": 82.5,
-        "over": -113,
-        "under": -113
+        "over": -106,
+        "under": -120
       },
       "betonline": {
         "line": 84.5,
@@ -383,8 +403,8 @@
       },
       "betmgm": {
         "line": 83.5,
-        "over": -130,
-        "under": 100
+        "over": -115,
+        "under": -115
       }
     },
     "Philadelphia Flyers": {
@@ -427,8 +447,8 @@
     "Chicago Blackhawks": {
       "fanduel": {
         "line": 69.5,
-        "over": -104,
-        "under": -122
+        "over": -106,
+        "under": -120
       },
       "betonline": {
         "line": 71.5,
@@ -464,8 +484,8 @@
     "Nashville Predators": {
       "fanduel": {
         "line": 95.5,
-        "over": -111,
-        "under": -115
+        "over": -104,
+        "under": -120
       },
       "betonline": {
         "line": 94.5,
@@ -491,13 +511,18 @@
         "line": 95.5,
         "over": -115,
         "under": -115
+      },
+      "kambi": {
+        "line": 93.5,
+        "over": -118,
+        "under": -106
       }
     },
     "Detroit Red Wings": {
       "fanduel": {
         "line": 75.5,
-        "over": -122,
-        "under": -104
+        "over": -108,
+        "under": -118
       },
       "betonline": {
         "line": 75.5,
@@ -526,15 +551,15 @@
       },
       "betmgm": {
         "line": 75.5,
-        "over": -125,
-        "under": -105
+        "over": -120,
+        "under": -110
       }
     },
     "Dallas Stars": {
       "fanduel": {
         "line": 105.5,
-        "over": -113,
-        "under": -113
+        "over": -120,
+        "under": -106
       },
       "betonline": {
         "line": 105.5,
@@ -570,8 +595,8 @@
     "Vegas Golden Knights": {
       "fanduel": {
         "line": 108.5,
-        "over": -106,
-        "under": -120
+        "over": -108,
+        "under": -118
       },
       "betonline": {
         "line": 108.5,
@@ -607,8 +632,8 @@
     "Montreal Canadiens": {
       "fanduel": {
         "line": 99.5,
-        "over": -111,
-        "under": -115
+        "over": -113,
+        "under": -113
       },
       "betonline": {
         "line": 99.5,
@@ -636,16 +661,16 @@
         "under": -112
       },
       "betmgm": {
-        "line": 100.5,
-        "over": -115,
-        "under": -115
+        "line": 99.5,
+        "over": -120,
+        "under": -110
       }
     },
     "Vancouver Canucks": {
       "fanduel": {
-        "line": 55.5,
-        "over": 110,
-        "under": -140
+        "line": 54.5,
+        "over": -102,
+        "under": -125
       },
       "betonline": {
         "line": 55.5,
@@ -666,6 +691,16 @@
         "line": 66.5,
         "over": -130,
         "under": 100
+      },
+      "kambi": {
+        "line": 55.5,
+        "over": -112,
+        "under": -112
+      },
+      "betmgm": {
+        "line": 54.5,
+        "over": -110,
+        "under": -120
       }
     },
     "Toronto Maple Leafs": {
@@ -691,8 +726,8 @@
       },
       "fanduel": {
         "line": 82.5,
-        "over": -120,
-        "under": -106
+        "over": -111,
+        "under": -115
       },
       "kambi": {
         "line": 84.5,
@@ -707,9 +742,9 @@
     },
     "Utah Mammoth": {
       "fanduel": {
-        "line": 99.5,
-        "over": -106,
-        "under": -120
+        "line": 98.5,
+        "over": -120,
+        "under": -106
       },
       "betonline": {
         "line": 99.5,
@@ -746,10 +781,10 @@
       "fanduel": {
         "line": 86.5,
         "over": -108,
-        "under": -120
+        "under": -118
       },
       "betonline": {
-        "line": 85.5,
+        "line": 87.5,
         "over": -115,
         "under": -115
       },
@@ -762,13 +797,23 @@
         "line": 87.5,
         "over": -110,
         "under": -120
+      },
+      "kambi": {
+        "line": 87.5,
+        "over": -106,
+        "under": -118
+      },
+      "betmgm": {
+        "line": 86.5,
+        "over": -115,
+        "under": -115
       }
     },
     "Carolina Hurricanes": {
       "fanduel": {
         "line": 121.5,
-        "over": -113,
-        "under": -113
+        "over": -115,
+        "under": -111
       },
       "betonline": {
         "line": 119.5,
@@ -819,8 +864,8 @@
       },
       "fanduel": {
         "line": 107.5,
-        "over": -102,
-        "under": -125
+        "over": -104,
+        "under": -122
       },
       "draftkings": {
         "line": 97.5,
@@ -833,19 +878,19 @@
         "under": -112
       },
       "betmgm": {
-        "line": 105.5,
-        "over": -125,
-        "under": -105
+        "line": 106.5,
+        "over": -120,
+        "under": -110
       }
     },
     "New York Rangers": {
       "fanduel": {
         "line": 90.5,
-        "over": -106,
-        "under": -120
+        "over": -104,
+        "under": -122
       },
       "betonline": {
-        "line": 91.5,
+        "line": 89.5,
         "over": -115,
         "under": -115
       },
@@ -863,13 +908,23 @@
         "line": 88.5,
         "over": -115,
         "under": -115
+      },
+      "kambi": {
+        "line": 89.5,
+        "over": -112,
+        "under": -112
+      },
+      "betmgm": {
+        "line": 89.5,
+        "over": -115,
+        "under": -115
       }
     },
     "Anaheim Ducks": {
       "fanduel": {
         "line": 85.5,
-        "over": -106,
-        "under": -120
+        "over": -108,
+        "under": -118
       },
       "betonline": {
         "line": 85.5,
@@ -893,8 +948,8 @@
       },
       "betmgm": {
         "line": 85.5,
-        "over": -110,
-        "under": -120
+        "over": -115,
+        "under": -115
       },
       "kambi": {
         "line": 86.5,
@@ -905,8 +960,8 @@
     "Boston Bruins": {
       "fanduel": {
         "line": 97.5,
-        "over": -115,
-        "under": -111
+        "over": -122,
+        "under": -104
       },
       "betonline": {
         "line": 96.5,
@@ -941,9 +996,9 @@
     },
     "Edmonton Oilers": {
       "fanduel": {
-        "line": 111.5,
-        "over": -102,
-        "under": -125
+        "line": 110.5,
+        "over": -111,
+        "under": -115
       },
       "betonline": {
         "line": 111.5,
@@ -979,13 +1034,13 @@
     "New York Islanders": {
       "fanduel": {
         "line": 90.5,
-        "over": -111,
-        "under": -115
+        "over": -113,
+        "under": -113
       },
       "betonline": {
-        "line": 90.5,
-        "over": -115,
-        "under": -115
+        "line": 89.5,
+        "over": -130,
+        "under": 100
       },
       "caesars": {
         "line": 86.5,
@@ -1001,13 +1056,23 @@
         "line": 87.5,
         "over": -120,
         "under": -110
+      },
+      "kambi": {
+        "line": 89.5,
+        "over": -125,
+        "under": 100
+      },
+      "betmgm": {
+        "line": 90.5,
+        "over": -110,
+        "under": -120
       }
     },
     "New Jersey Devils": {
       "fanduel": {
         "line": 113.5,
-        "over": -122,
-        "under": -104
+        "over": -125,
+        "under": -102
       },
       "betonline": {
         "line": 112.5,
@@ -1028,18 +1093,28 @@
         "line": 104.5,
         "over": -130,
         "under": 100
+      },
+      "kambi": {
+        "line": 111.5,
+        "over": -118,
+        "under": -106
+      },
+      "betmgm": {
+        "line": 113.5,
+        "over": -125,
+        "under": -105
       }
     },
     "Washington Capitals": {
       "fanduel": {
         "line": 96.5,
-        "over": -120,
-        "under": -106
+        "over": -122,
+        "under": -104
       },
       "betonline": {
         "line": 96.5,
-        "over": -115,
-        "under": -115
+        "over": -120,
+        "under": -110
       },
       "caesars": {
         "line": 103.5,
@@ -1055,6 +1130,16 @@
         "line": 102.5,
         "over": -115,
         "under": -115
+      },
+      "kambi": {
+        "line": 96.5,
+        "over": -118,
+        "under": -106
+      },
+      "betmgm": {
+        "line": 96.5,
+        "over": -120,
+        "under": -110
       }
     },
     "Winnipeg Jets": {
@@ -1070,8 +1155,8 @@
       },
       "fanduel": {
         "line": 89.5,
-        "over": -104,
-        "under": -122
+        "over": -122,
+        "under": -104
       },
       "circa": {
         "line": 83.5,
@@ -1085,8 +1170,8 @@
       },
       "betmgm": {
         "line": 88.5,
-        "over": -105,
-        "under": -125
+        "over": -110,
+        "under": -120
       },
       "kambi": {
         "line": 86.5,
@@ -1103,22 +1188,26 @@
           "betonline": 2800,
           "circa": 500,
           "caesars": 650,
-          "dazn": 9900,
+          "dazn": 6400,
           "draftkings": 900,
           "betano": 1200,
-          "fanduel": 5000
+          "fanduel": 5000,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Connor Hellebuyck": {
         "team": "",
         "prices": {
-          "betonline": 700,
+          "betonline": 650,
           "circa": 600,
           "caesars": 1100,
-          "dazn": 900,
+          "dazn": 650,
           "draftkings": 650,
           "betano": 600,
-          "fanduel": 600
+          "fanduel": 600,
+          "kambi": 650,
+          "betmgm": 800
         }
       },
       "Igor Shesterkin": {
@@ -1131,25 +1220,29 @@
       "Andrei Vasilevskiy": {
         "team": "",
         "prices": {
-          "betonline": 2800,
+          "betonline": 2000,
           "circa": 800,
           "caesars": 850,
-          "dazn": 2900,
+          "dazn": 2400,
           "draftkings": 1300,
           "betano": 1400,
-          "fanduel": 2000
+          "fanduel": 2000,
+          "kambi": 2000,
+          "betmgm": 2500
         }
       },
       "Ilya Sorokin": {
         "team": "",
         "prices": {
-          "betonline": 1000,
+          "betonline": 700,
           "circa": 800,
           "caesars": 800,
-          "dazn": 600,
+          "dazn": 550,
           "draftkings": 1000,
           "betano": 1200,
-          "fanduel": 600
+          "fanduel": 600,
+          "kambi": 650,
+          "betmgm": 600
         }
       },
       "Jacob Markstrom": {
@@ -1159,33 +1252,39 @@
           "circa": 1500,
           "caesars": 5000,
           "draftkings": 5000,
-          "dazn": 9900,
+          "dazn": 7900,
           "betano": 4900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Jeremy Swayman": {
         "team": "",
         "prices": {
-          "betonline": 1200,
+          "betonline": 1600,
           "circa": 1200,
           "caesars": 650,
-          "dazn": 1900,
+          "dazn": 2400,
           "draftkings": 450,
           "betano": 450,
-          "fanduel": 2000
+          "fanduel": 2000,
+          "kambi": 2000,
+          "betmgm": 3000
         }
       },
       "Jesper Wallstedt": {
         "team": "",
         "prices": {
-          "betonline": 200,
+          "betonline": 250,
           "circa": 2000,
           "caesars": 1100,
-          "dazn": 300,
+          "dazn": 250,
           "draftkings": 700,
           "betano": 450,
-          "fanduel": 270
+          "fanduel": 270,
+          "kambi": 250,
+          "betmgm": 250
         }
       },
       "Jet Greaves": {
@@ -1195,19 +1294,23 @@
           "circa": 1700,
           "caesars": 3000,
           "draftkings": 4000,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Jake Oettinger": {
         "team": "",
         "prices": {
-          "betonline": 500,
+          "betonline": 800,
           "circa": 2800,
           "caesars": 650,
-          "dazn": 900,
+          "dazn": 850,
           "draftkings": 550,
           "betano": 600,
-          "fanduel": 950
+          "fanduel": 950,
+          "kambi": 900,
+          "betmgm": 900
         }
       },
       "Lukas Dostal": {
@@ -1218,8 +1321,10 @@
           "caesars": 7000,
           "draftkings": 6500,
           "betano": 7900,
-          "dazn": 29900,
-          "fanduel": 30000
+          "dazn": 24900,
+          "fanduel": 30000,
+          "kambi": 25000,
+          "betmgm": 25000
         }
       },
       "Jakub Dobes": {
@@ -1229,7 +1334,9 @@
           "circa": 2800,
           "caesars": 5000,
           "draftkings": 6000,
-          "betano": 7900
+          "betano": 7900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Karel Vejmelka": {
@@ -1240,8 +1347,10 @@
           "caesars": 3000,
           "draftkings": 4000,
           "betano": 6400,
-          "dazn": 14900,
-          "fanduel": 30000
+          "dazn": 24900,
+          "fanduel": 30000,
+          "kambi": 20000,
+          "betmgm": 25000
         }
       },
       "Brandon Bussi": {
@@ -1251,19 +1360,23 @@
           "circa": 4000,
           "caesars": 3000,
           "draftkings": 5000,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 19900,
+          "betmgm": 20000
         }
       },
       "Linus Ullmark": {
         "team": "",
         "prices": {
-          "betonline": 400,
+          "betonline": 225,
           "circa": 3500,
           "caesars": 850,
           "draftkings": 900,
-          "dazn": 200,
+          "dazn": 275,
           "betano": 900,
-          "fanduel": 260
+          "fanduel": 260,
+          "kambi": 225,
+          "betmgm": 270
         }
       },
       "Scott Wedgewood": {
@@ -1273,7 +1386,9 @@
           "circa": 7000,
           "caesars": 5000,
           "draftkings": 4500,
-          "betano": 6900
+          "betano": 6900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Mackenzie Blackwood": {
@@ -1284,7 +1399,9 @@
           "caesars": 2500,
           "draftkings": 4000,
           "dazn": 4900,
-          "betano": 3900
+          "betano": 3900,
+          "kambi": 5000,
+          "betmgm": 6000
         }
       },
       "Spencer Knight": {
@@ -1294,9 +1411,11 @@
           "circa": 6000,
           "caesars": 7000,
           "draftkings": 6000,
-          "dazn": 4900,
+          "dazn": 9900,
           "betano": 7900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Dan Vladar": {
@@ -1306,7 +1425,9 @@
           "circa": 5000,
           "caesars": 6000,
           "draftkings": 6000,
-          "betano": 7900
+          "betano": 7900,
+          "dazn": 19900,
+          "betmgm": 20000
         }
       },
       "Sergei Bobrovsky": {
@@ -1316,7 +1437,9 @@
           "circa": 7000,
           "caesars": 5000,
           "draftkings": 5000,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 29900,
+          "betmgm": 20000
         }
       },
       "Frederik Andersen": {
@@ -1337,8 +1460,10 @@
           "caesars": 5500,
           "draftkings": 5000,
           "betano": 6400,
-          "dazn": 14900,
-          "fanduel": 22500
+          "dazn": 19900,
+          "fanduel": 22500,
+          "kambi": 15000,
+          "betmgm": 25000
         }
       },
       "Jake Allen": {
@@ -1353,11 +1478,13 @@
         "prices": {
           "circa": 6500,
           "caesars": 7000,
-          "betonline": 2000,
+          "betonline": 1800,
           "draftkings": 5000,
-          "dazn": 1900,
+          "dazn": 1200,
           "betano": 2900,
-          "fanduel": 1200
+          "fanduel": 1200,
+          "kambi": 1300,
+          "betmgm": 1300
         }
       },
       "Carter Hart": {
@@ -1367,9 +1494,10 @@
           "circa": 8000,
           "caesars": 7000,
           "draftkings": 6000,
-          "dazn": 9900,
+          "dazn": 12400,
           "betano": 5900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "betmgm": 15000
         }
       },
       "Ukko-Pekka Luukkonen": {
@@ -1379,7 +1507,9 @@
           "circa": 5000,
           "caesars": 8000,
           "draftkings": 10000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "John Gibson": {
@@ -1389,7 +1519,9 @@
           "circa": 10000,
           "caesars": 10000,
           "draftkings": 8000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Yaroslav Askarov": {
@@ -1399,9 +1531,11 @@
           "circa": 7000,
           "caesars": 8000,
           "draftkings": 5000,
-          "dazn": 29900,
+          "dazn": 24900,
           "betano": 5900,
-          "fanduel": 22500
+          "fanduel": 22500,
+          "kambi": 25000,
+          "betmgm": 20000
         }
       },
       "Filip Gustavsson": {
@@ -1411,30 +1545,36 @@
           "circa": 12500,
           "caesars": 10000,
           "draftkings": 8000,
-          "betano": 7900
+          "betano": 7900,
+          "dazn": 19900,
+          "betmgm": 30000
         }
       },
       "Juuse Saros": {
         "team": "",
         "prices": {
-          "betonline": 2500,
+          "betonline": 1000,
           "circa": 6000,
           "caesars": 7000,
           "draftkings": 6000,
-          "dazn": 600,
+          "dazn": 900,
           "betano": 5900,
-          "fanduel": 950
+          "fanduel": 950,
+          "kambi": 900,
+          "betmgm": 950
         }
       },
       "Jacob Fowler": {
         "team": "",
         "prices": {
           "circa": 10000,
-          "betonline": 800,
+          "betonline": 1200,
           "draftkings": 1500,
-          "dazn": 1200,
+          "dazn": 1300,
           "betano": 1900,
-          "fanduel": 1200
+          "fanduel": 1200,
+          "kambi": 1100,
+          "betmgm": 1500
         }
       },
       "Thatcher Demko": {
@@ -1454,8 +1594,10 @@
           "caesars": 15000,
           "draftkings": 8000,
           "betano": 9900,
-          "dazn": 29900,
-          "fanduel": 22500
+          "dazn": 19900,
+          "fanduel": 22500,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Arturs Silovs": {
@@ -1464,7 +1606,9 @@
           "circa": 30000,
           "caesars": 15000,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "dazn": 19900,
+          "betmgm": 30000
         }
       },
       "Jordan Binnington": {
@@ -1474,7 +1618,9 @@
           "circa": 15000,
           "caesars": 12500,
           "draftkings": 8000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Alex Lyon": {
@@ -1483,7 +1629,9 @@
           "betonline": 10000,
           "caesars": 15000,
           "draftkings": 10000,
-          "betano": 14900
+          "betano": 14900,
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Joey Daccord": {
@@ -1493,7 +1641,9 @@
           "circa": 20000,
           "caesars": 10000,
           "draftkings": 8000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Philipp Grubauer": {
@@ -1502,7 +1652,9 @@
           "betonline": 10000,
           "caesars": 20000,
           "draftkings": 10000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 14900,
+          "betmgm": 30000
         }
       },
       "Adin Hill": {
@@ -1512,7 +1664,9 @@
           "circa": 20000,
           "caesars": 20000,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "dazn": 9900,
+          "betmgm": 20000
         }
       },
       "Kevin Lankinen": {
@@ -1520,7 +1674,9 @@
         "prices": {
           "betonline": 10000,
           "draftkings": 10000,
-          "betano": 14900
+          "betano": 14900,
+          "dazn": 49900,
+          "betmgm": 50000
         }
       },
       "Dustin Wolf": {
@@ -1530,7 +1686,9 @@
           "circa": 12500,
           "caesars": 15000,
           "draftkings": 8000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Tristan Jarry": {
@@ -1540,7 +1698,9 @@
           "circa": 30000,
           "caesars": 20000,
           "draftkings": 6500,
-          "betano": 12400
+          "betano": 12400,
+          "dazn": 9900,
+          "betmgm": 10000
         }
       },
       "Elvis Merzlikins": {
@@ -1557,13 +1717,16 @@
           "circa": 17500,
           "caesars": 20000,
           "draftkings": 6500,
-          "betano": 7900
+          "betano": 7900,
+          "dazn": 9900,
+          "betmgm": 15000
         }
       },
       "Devon Levi": {
         "team": "",
         "prices": {
-          "fanduel": 15000
+          "fanduel": 15000,
+          "betmgm": 12500
         }
       },
       "Connor Ingram": {
@@ -1578,10 +1741,12 @@
         "prices": {
           "circa": 10000,
           "draftkings": 2200,
-          "betonline": 1000,
-          "dazn": 1200,
+          "betonline": 1400,
+          "dazn": 1700,
           "betano": 900,
-          "fanduel": 1600
+          "fanduel": 1600,
+          "kambi": 1500,
+          "betmgm": 1800
         }
       },
       "Anton Forsberg": {
@@ -1590,13 +1755,15 @@
           "circa": 12500,
           "betonline": 8000,
           "draftkings": 6000,
-          "betano": 7900
+          "betano": 7900,
+          "dazn": 14900
         }
       },
       "Joseph Woll": {
         "team": "",
         "prices": {
-          "circa": 15000
+          "circa": 15000,
+          "betmgm": 20000
         }
       },
       "Sergei Murashov": {
@@ -1622,47 +1789,58 @@
         "prices": {
           "betonline": 6600,
           "draftkings": 5000,
-          "betano": 4900
+          "betano": 4900,
+          "kambi": 10000,
+          "dazn": 14900,
+          "betmgm": 15000
         }
       },
       "Devin Levi": {
         "team": "",
         "prices": {
-          "dazn": 14900
+          "dazn": 12400
         }
       },
       "Devin Cooley": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 20000
+        }
       },
       "Daniil Tarasov": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 10000
+        }
       }
     },
     "calder": {
       "Porter Martone": {
         "team": "",
         "prices": {
-          "betonline": 4000,
+          "betonline": 10000,
           "caesars": 400,
           "bet365": 450,
-          "dazn": 6400,
+          "dazn": 9900,
           "draftkings": 1800,
           "betano": 1900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 12500
         }
       },
       "Gavin McKenna": {
         "team": "",
         "prices": {
-          "betonline": 1400,
+          "betonline": 1800,
           "caesars": 275,
           "bet365": 250,
-          "dazn": 1400,
+          "dazn": 1700,
           "draftkings": 255,
           "betano": 300,
-          "fanduel": 1800
+          "fanduel": 2000,
+          "kambi": 1700,
+          "betmgm": 2200
         }
       },
       "Ivar Stenberg": {
@@ -1671,45 +1849,53 @@
           "betonline": 900,
           "caesars": 400,
           "bet365": 425,
-          "dazn": 1600,
+          "dazn": 900,
           "draftkings": 500,
           "betano": 500,
-          "fanduel": 700
+          "fanduel": 750,
+          "kambi": 800,
+          "betmgm": 1200
         }
       },
       "Cole Hutson": {
         "team": "",
         "prices": {
-          "betonline": 450,
+          "betonline": -125,
           "caesars": 900,
           "bet365": 850,
           "draftkings": 700,
           "betano": 800,
-          "fanduel": -105
+          "fanduel": -125,
+          "kambi": -125,
+          "betmgm": -130
         }
       },
       "Anton Frondell": {
         "team": "",
         "prices": {
-          "betonline": 4000,
+          "betonline": 10000,
           "caesars": 950,
           "bet365": 1000,
-          "dazn": 7900,
+          "dazn": 9900,
           "draftkings": 1000,
           "betano": 1900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Roman Kantserov": {
         "team": "",
         "prices": {
-          "betonline": 550,
+          "betonline": 375,
           "caesars": 700,
           "bet365": 800,
-          "dazn": 350,
+          "dazn": 450,
           "draftkings": 1200,
           "betano": 1200,
-          "fanduel": 480
+          "fanduel": 480,
+          "kambi": 500,
+          "betmgm": 500
         }
       },
       "Konsta Helenius": {
@@ -1720,19 +1906,24 @@
           "bet365": 3500,
           "draftkings": 10000,
           "betano": 9900,
-          "fanduel": 5000
+          "fanduel": 6500,
+          "kambi": 5000,
+          "dazn": 6400,
+          "betmgm": 8000
         }
       },
       "James Hagens": {
         "team": "",
         "prices": {
-          "betonline": 1800,
+          "betonline": 2500,
           "caesars": 1300,
           "bet365": 1500,
-          "dazn": 2200,
+          "dazn": 1700,
           "draftkings": 1000,
           "betano": 650,
-          "fanduel": 2200
+          "fanduel": 2200,
+          "kambi": 2000,
+          "betmgm": 1600
         }
       },
       "Ilya Protas": {
@@ -1742,9 +1933,11 @@
           "caesars": 3500,
           "bet365": 4000,
           "draftkings": 10000,
-          "dazn": 14900,
+          "dazn": 19900,
           "betano": 7900,
-          "fanduel": 15000
+          "fanduel": 15000,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Viggo Bjorck": {
@@ -1753,10 +1946,12 @@
           "betonline": 4000,
           "caesars": 2400,
           "bet365": 2500,
-          "dazn": 5900,
+          "dazn": 14900,
           "draftkings": 7500,
           "betano": 7900,
-          "fanduel": 22500
+          "fanduel": 22500,
+          "kambi": 7500,
+          "betmgm": 15000
         }
       },
       "Tij Iginla": {
@@ -1780,19 +1975,23 @@
           "bet365": 6000,
           "draftkings": 15000,
           "betano": 9900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Jacob Fowler": {
         "team": "",
         "prices": {
-          "betonline": -190,
+          "betonline": 275,
           "caesars": 5000,
           "bet365": 3000,
-          "dazn": 130,
+          "dazn": 300,
           "draftkings": 225,
           "betano": 175,
-          "fanduel": 310
+          "fanduel": 320,
+          "kambi": 275,
+          "betmgm": 320
         }
       },
       "Sam O'Reilly": {
@@ -1803,7 +2002,8 @@
         "team": "",
         "prices": {
           "caesars": 12500,
-          "fanduel": 22500
+          "fanduel": 30000,
+          "kambi": 20000
         }
       },
       "Brady Martin": {
@@ -1829,7 +2029,8 @@
           "betonline": 12500,
           "caesars": 7500,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "betmgm": 30000
         }
       },
       "Bill Zonnon": {
@@ -1856,12 +2057,14 @@
         "team": "",
         "prices": {
           "bet365": 1600,
-          "betonline": 1600,
+          "betonline": 1000,
           "caesars": 1600,
           "draftkings": 1500,
           "betano": 900,
-          "dazn": 800,
-          "fanduel": 1000
+          "dazn": 900,
+          "fanduel": 1000,
+          "kambi": 1100,
+          "betmgm": 1000
         }
       },
       "Quentin Musty": {
@@ -1906,12 +2109,13 @@
         "team": "",
         "prices": {
           "caesars": 2800,
-          "betonline": 4000,
+          "betonline": 2500,
           "bet365": 3000,
           "draftkings": 3000,
-          "dazn": 2900,
+          "dazn": 2400,
           "betano": 2900,
-          "fanduel": 2200
+          "fanduel": 2200,
+          "betmgm": 3000
         }
       },
       "Bradly Nadeau": {
@@ -1920,7 +2124,9 @@
           "betonline": 15000,
           "caesars": 7000,
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 49900,
+          "betmgm": 50000
         }
       },
       "Alberts A mits": {
@@ -1983,14 +2189,18 @@
           "betonline": 12500,
           "caesars": 17500,
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 24900,
+          "betmgm": 35000
         }
       },
       "Felix Unger Sorum": {
         "team": "",
         "prices": {
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 49900,
+          "betmgm": 50000
         }
       },
       "Jackson Smith": {
@@ -2008,7 +2218,9 @@
         "prices": {
           "betonline": 15000,
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Cole Beaudoin": {
@@ -2059,8 +2271,10 @@
           "betonline": 3300,
           "draftkings": 1500,
           "betano": 900,
-          "dazn": 7900,
-          "fanduel": 22500
+          "dazn": 14900,
+          "fanduel": 22500,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Nikita Chibrikov": {
@@ -2079,7 +2293,8 @@
         "team": "",
         "prices": {
           "caesars": 8500,
-          "fanduel": 22500
+          "fanduel": 30000,
+          "kambi": 20000
         }
       },
       "Carson Carels": {
@@ -2122,7 +2337,9 @@
         "prices": {
           "caesars": 15000,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Oscar Fisker Mølgaard": {
@@ -2131,13 +2348,17 @@
       },
       "Sandis Vilmanis": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 30000
+        }
       },
       "Luca Cagnoni": {
         "team": "",
         "prices": {
           "caesars": 7500,
-          "fanduel": 30000
+          "fanduel": 30000,
+          "kambi": 25000,
+          "dazn": 29900
         }
       },
       "Adam Jiricek": {
@@ -2145,19 +2366,23 @@
         "prices": {
           "betonline": 12500,
           "bet365": 8000,
-          "draftkings": 15000
+          "draftkings": 15000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Dylan Garand": {
         "team": "",
         "prices": {
-          "betonline": 8000,
+          "betonline": 5500,
           "caesars": 1100,
           "bet365": 1200,
           "draftkings": 3500,
-          "dazn": 4900,
+          "dazn": 5400,
           "betano": 4900,
-          "fanduel": 5000
+          "fanduel": 6500,
+          "kambi": 5000,
+          "betmgm": 8000
         }
       },
       "Owen Michaels": {
@@ -2179,7 +2404,9 @@
       },
       "T.J Hughes": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "kambi": 2300
+        }
       },
       "Frederic Brunet": {
         "team": "",
@@ -2193,7 +2420,9 @@
       },
       "Roger Mcqueen": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "dazn": 29900
+        }
       },
       "Jake O'brien": {
         "team": "",
@@ -2205,9 +2434,7 @@
       },
       "Stian Solberg": {
         "team": "",
-        "prices": {
-          "dazn": 4900
-        }
+        "prices": {}
       }
     },
     "hart": {
@@ -2220,7 +2447,10 @@
           "circa": 240,
           "draftkings": -165,
           "betano": -278,
-          "kalshi": -609
+          "fanduel": -600,
+          "kalshi": -609,
+          "kambi": -670,
+          "betmgm": -625
         }
       },
       "Nathan MacKinnon": {
@@ -2231,72 +2461,88 @@
           "bet365": 350,
           "circa": 325,
           "draftkings": 800,
-          "betano": 1200
+          "betano": 1200,
+          "kambi": 10000
         }
       },
       "Macklin Celebrini": {
         "team": "",
         "prices": {
-          "betonline": 2200,
+          "betonline": 2800,
           "caesars": 550,
           "bet365": 550,
           "circa": 425,
-          "dazn": 2400,
+          "dazn": 4900,
           "draftkings": 1700,
           "betano": 1700,
-          "kalshi": 3129
+          "fanduel": 2000,
+          "kalshi": 3129,
+          "kambi": 2500,
+          "betmgm": 5500
         }
       },
       "Leon Draisaitl": {
         "team": "",
         "prices": {
-          "betonline": 1600,
+          "betonline": 1800,
           "caesars": 1500,
           "bet365": 1600,
           "circa": 1000,
-          "dazn": 1600,
+          "dazn": 1700,
           "draftkings": 2000,
           "betano": 1900,
-          "kalshi": 4825
+          "fanduel": 3000,
+          "kalshi": 4825,
+          "kambi": 1500,
+          "betmgm": 3500
         }
       },
       "Nikita Kucherov": {
         "team": "",
         "prices": {
-          "betonline": 2000,
+          "betonline": 3300,
           "caesars": 1400,
           "bet365": 1500,
           "circa": 875,
-          "dazn": 2900,
+          "dazn": 3900,
           "draftkings": 2000,
           "betano": 1700,
-          "kalshi": 456
+          "fanduel": 3500,
+          "kalshi": 456,
+          "kambi": 3400,
+          "betmgm": 4500
         }
       },
       "Kirill Kaprizov": {
         "team": "",
         "prices": {
-          "betonline": 1000,
+          "betonline": 1100,
           "caesars": 1200,
           "bet365": 1200,
           "circa": 2000,
-          "dazn": 1000,
+          "dazn": 900,
           "draftkings": 950,
           "betano": 900,
-          "kalshi": 756
+          "fanduel": 1000,
+          "kalshi": 756,
+          "kambi": 1000,
+          "betmgm": 1100
         }
       },
       "Auston Matthews": {
         "team": "",
         "prices": {
-          "betonline": 4000,
+          "betonline": 5000,
           "caesars": 2500,
           "bet365": 2500,
           "circa": 2800,
-          "dazn": 3900,
+          "dazn": 7900,
           "draftkings": 3000,
           "betano": 3400,
-          "kalshi": 9252
+          "fanduel": 3000,
+          "kalshi": 9252,
+          "kambi": 4000,
+          "betmgm": 8000
         }
       },
       "David Pastrnak": {
@@ -2306,48 +2552,59 @@
           "caesars": 2400,
           "bet365": 2200,
           "circa": 1600,
-          "dazn": 7400,
+          "dazn": 9900,
           "draftkings": 3000,
           "betano": 5900,
-          "kalshi": 5098
+          "fanduel": 5500,
+          "kalshi": 5098,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Jack Hughes": {
         "team": "",
         "prices": {
-          "betonline": 2800,
+          "betonline": 1400,
           "caesars": 3000,
           "bet365": 2800,
           "circa": 2500,
-          "dazn": 1900,
+          "dazn": 1400,
           "draftkings": 3500,
           "betano": 3900,
-          "kalshi": 529
+          "fanduel": 2000,
+          "kalshi": 529,
+          "kambi": 1500,
+          "betmgm": 2000
         }
       },
       "Jack Eichel": {
         "team": "",
         "prices": {
-          "betonline": 3300,
+          "betonline": 5500,
           "caesars": 3000,
           "bet365": 3500,
           "circa": 6000,
-          "dazn": 3400,
+          "dazn": 4900,
           "draftkings": 2000,
           "betano": 1900,
-          "kalshi": 4579
+          "fanduel": 3000,
+          "kalshi": 4579,
+          "kambi": 4000,
+          "betmgm": 5000
         }
       },
       "Mitchell Marner": {
         "team": "",
         "prices": {
-          "betonline": 8000,
+          "betonline": 10000,
           "caesars": 4000,
           "bet365": 4000,
           "circa": 6000,
           "draftkings": 8000,
           "betano": 7900,
-          "dazn": 9900
+          "fanduel": 10000,
+          "kambi": 8000,
+          "betmgm": 20000
         }
       },
       "Cale Makar": {
@@ -2357,9 +2614,12 @@
           "caesars": 4000,
           "bet365": 5000,
           "circa": 4500,
-          "dazn": 9900,
+          "dazn": 19900,
           "draftkings": 7500,
-          "betano": 9900
+          "betano": 9900,
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 20000
         }
       },
       "Nick Suzuki": {
@@ -2370,20 +2630,26 @@
           "bet365": 3000,
           "circa": 7500,
           "draftkings": 10000,
-          "dazn": 9900,
-          "betano": 12400
+          "dazn": 14900,
+          "betano": 12400,
+          "fanduel": 15000,
+          "kambi": 12500,
+          "betmgm": 20000
         }
       },
       "Tage Thompson": {
         "team": "",
         "prices": {
-          "betonline": 7500,
+          "betonline": 10000,
           "caesars": 7000,
           "bet365": 6000,
           "circa": 7000,
           "draftkings": 10000,
-          "dazn": 9900,
-          "betano": 7900
+          "dazn": 14900,
+          "betano": 7900,
+          "fanduel": 10000,
+          "kambi": 7500,
+          "betmgm": 20000
         }
       },
       "Jason Robertson": {
@@ -2394,8 +2660,11 @@
           "bet365": 6000,
           "circa": 5000,
           "draftkings": 7500,
-          "dazn": 9900,
-          "betano": 9900
+          "dazn": 19900,
+          "betano": 9900,
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Quinn Hughes": {
@@ -2405,10 +2674,13 @@
           "caesars": 5000,
           "bet365": 6000,
           "circa": 10000,
-          "dazn": 9900,
+          "dazn": 8900,
           "draftkings": 7500,
           "betano": 9900,
-          "kalshi": 4579
+          "fanduel": 7500,
+          "kalshi": 4579,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Connor Bedard": {
@@ -2418,7 +2690,8 @@
           "caesars": 10000,
           "circa": 9000,
           "draftkings": 10000,
-          "betano": 9900
+          "betano": 9900,
+          "kambi": 10000
         }
       },
       "Cole Caufield": {
@@ -2429,8 +2702,11 @@
           "bet365": 7500,
           "circa": 10000,
           "draftkings": 10000,
-          "dazn": 9900,
-          "betano": 9900
+          "dazn": 14900,
+          "betano": 9900,
+          "fanduel": 10000,
+          "kambi": 8000,
+          "betmgm": 20000
         }
       },
       "Connor Hellebuyck": {
@@ -2439,8 +2715,10 @@
           "betonline": 15000,
           "circa": 7500,
           "draftkings": 8000,
-          "dazn": 9900,
-          "betano": 9900
+          "dazn": 19900,
+          "betano": 9900,
+          "kambi": 8000,
+          "betmgm": 20000
         }
       },
       "Andrei Vasilevskiy": {
@@ -2450,7 +2728,10 @@
           "circa": 17500,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 14900,
+          "fanduel": 15000,
+          "kambi": 12500,
+          "betmgm": 25000
         }
       },
       "Matthew Schaefer": {
@@ -2459,8 +2740,11 @@
           "betonline": 10000,
           "circa": 12500,
           "draftkings": 15000,
-          "dazn": 9900,
-          "betano": 14900
+          "dazn": 14900,
+          "betano": 14900,
+          "fanduel": 15000,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Jeremy Swayman": {
@@ -2468,19 +2752,25 @@
         "prices": {
           "draftkings": 12000,
           "betano": 12400,
-          "dazn": 12900
+          "dazn": 14900,
+          "fanduel": 15000,
+          "kambi": 12500,
+          "betmgm": 15000
         }
       },
       "Mikko Rantanen": {
         "team": "",
         "prices": {
-          "betonline": 7500,
+          "betonline": 8000,
           "caesars": 5000,
           "bet365": 5000,
           "circa": 12500,
-          "dazn": 7400,
+          "dazn": 7900,
           "draftkings": 6000,
-          "betano": 7900
+          "betano": 7900,
+          "fanduel": 10000,
+          "kambi": 7500,
+          "betmgm": 12500
         }
       },
       "Sidney Crosby": {
@@ -2490,7 +2780,10 @@
           "circa": 30000,
           "draftkings": 15000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 29900,
+          "fanduel": 20000,
+          "kambi": 10000,
+          "betmgm": 30000
         }
       },
       "Ilya Sorokin": {
@@ -2500,7 +2793,10 @@
           "circa": 15000,
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 19900,
+          "fanduel": 20000,
+          "kambi": 25000,
+          "betmgm": 25000
         }
       },
       "Igor Shesterkin": {
@@ -2515,7 +2811,10 @@
           "betonline": 15000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 14900,
+          "fanduel": 20000,
+          "kambi": 17500,
+          "betmgm": 20000
         }
       },
       "Aleksander Barkov": {
@@ -2524,7 +2823,10 @@
           "betonline": 5000,
           "circa": 30000,
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 25000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Wyatt Johnston": {
@@ -2532,12 +2834,18 @@
         "prices": {
           "circa": 15000,
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "fanduel": 30000,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Porter Martone": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "fanduel": 30000
+        }
       },
       "Brayden Point": {
         "team": "",
@@ -2545,7 +2853,10 @@
           "betonline": 15000,
           "draftkings": 17000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 19900,
+          "fanduel": 30000,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Matthew Tkachuk": {
@@ -2556,12 +2867,18 @@
           "draftkings": 10000,
           "betano": 14900,
           "dazn": 14900,
-          "kalshi": 4825
+          "fanduel": 30000,
+          "kalshi": 4825,
+          "kambi": 10000,
+          "betmgm": 30000
         }
       },
       "Brandon Hagel": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "fanduel": 30000,
+          "betmgm": 30000
+        }
       },
       "Brady Tkachuk": {
         "team": "",
@@ -2572,7 +2889,10 @@
           "circa": 30000,
           "draftkings": 10000,
           "dazn": 9900,
-          "betano": 9900
+          "betano": 9900,
+          "fanduel": 30000,
+          "kambi": 10000,
+          "betmgm": 20000
         }
       },
       "Leo Carlsson": {
@@ -2584,7 +2904,10 @@
           "circa": 25000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 9900,
+          "fanduel": 20000,
+          "kambi": 15000,
+          "betmgm": 15000
         }
       },
       "Cutter Gauthier": {
@@ -2592,8 +2915,12 @@
         "prices": {
           "circa": 25000,
           "draftkings": 30000,
-          "dazn": 9900,
-          "betano": 29900
+          "dazn": 5900,
+          "betano": 29900,
+          "fanduel": 30000,
+          "kambi": 10000,
+          "betmgm": 15000,
+          "betonline": 8000
         }
       },
       "Zach Werenski": {
@@ -2603,7 +2930,10 @@
           "circa": 15000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 29900,
+          "fanduel": 30000,
+          "kambi": 20000,
+          "betmgm": 50000
         }
       },
       "Ivan Demidov": {
@@ -2613,11 +2943,14 @@
       "Evan Bouchard": {
         "team": "",
         "prices": {
-          "betonline": 8000,
+          "betonline": 10000,
           "bet365": 6000,
           "draftkings": 8000,
-          "dazn": 9900,
-          "betano": 9900
+          "dazn": 12400,
+          "betano": 9900,
+          "fanduel": 3500,
+          "kambi": 8000,
+          "betmgm": 12500
         }
       },
       "Thomas Harley": {
@@ -2631,12 +2964,17 @@
           "bet365": 8000,
           "draftkings": 12000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 14900,
+          "fanduel": 30000,
+          "kambi": 15000,
+          "betmgm": 25000
         }
       },
       "Gavin McKenna": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 50000
+        }
       },
       "Kyle Connor": {
         "team": "",
@@ -2646,14 +2984,21 @@
           "bet365": 5000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 6900,
+          "fanduel": 30000,
+          "kambi": 20000,
+          "betmgm": 20000
         }
       },
       "Alex Ovechkin": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "fanduel": 30000,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Lane Hutson": {
@@ -2662,15 +3007,22 @@
           "betonline": 10000,
           "circa": 25000,
           "draftkings": 15000,
-          "dazn": 4900,
-          "betano": 19900
+          "dazn": 19900,
+          "betano": 19900,
+          "fanduel": 30000,
+          "kambi": 6000,
+          "betmgm": 30000
         }
       },
       "Nico Hischier": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "fanduel": 30000,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Matthew Boldy": {
@@ -2682,14 +3034,20 @@
           "circa": 25000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 14900,
+          "fanduel": 30000,
+          "kambi": 20000,
+          "betmgm": 30000
         }
       },
       "Adam Fox": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Adrian Kempe": {
@@ -2698,7 +3056,9 @@
           "betonline": 15000,
           "draftkings": 17000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Alex DeBrincat": {
@@ -2707,7 +3067,9 @@
           "betonline": 15000,
           "draftkings": 17000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 19900,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Andrei Svechnikov": {
@@ -2715,7 +3077,9 @@
         "prices": {
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 14900,
+          "kambi": 20000,
+          "betmgm": 30000
         }
       },
       "Artemi Panarin": {
@@ -2725,14 +3089,18 @@
           "circa": 27500,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 19900,
+          "kambi": 12500,
+          "betmgm": 30000
         }
       },
       "Brad Marchand": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900
         }
       },
       "Clayton Keller": {
@@ -2742,7 +3110,9 @@
           "caesars": 10000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 6900,
+          "kambi": 12500,
+          "betmgm": 15000
         }
       },
       "Dylan Guenther": {
@@ -2750,7 +3120,9 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 29900,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Dylan Larkin": {
@@ -2758,7 +3130,9 @@
         "prices": {
           "betonline": 15000,
           "draftkings": 17000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 17500,
+          "dazn": 29900
         }
       },
       "Elias Pettersson (f)": {
@@ -2766,14 +3140,19 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Evgeni Malkin": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Filip Forsberg": {
@@ -2781,14 +3160,19 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 19900,
+          "kambi": 25000,
+          "betmgm": 25000
         }
       },
       "JT Miller": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Jake Guentzel": {
@@ -2797,14 +3181,19 @@
           "betonline": 15000,
           "draftkings": 17000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 14900,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Jesper Bratt": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Jordan Kyrou": {
@@ -2813,7 +3202,9 @@
           "betonline": 15000,
           "draftkings": 17000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 29900,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Juraj Slafkovsky": {
@@ -2821,14 +3212,20 @@
         "prices": {
           "circa": 20000,
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Juuse Saros": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Kevin Fiala": {
@@ -2836,14 +3233,19 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Kirill Marchenko": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Logan Cooley": {
@@ -2851,14 +3253,19 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "kambi": 25000,
+          "betmgm": 25000
         }
       },
       "Logan Stankoven": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Mark Scheifele": {
@@ -2868,15 +3275,20 @@
           "caesars": 10000,
           "bet365": 6000,
           "draftkings": 15000,
-          "dazn": 9900,
-          "betano": 14900
+          "dazn": 14900,
+          "betano": 14900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Mark Stone": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Mathew Barzal": {
@@ -2884,42 +3296,59 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Matt Duchene": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Mika Zibanejad": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Nick Schmaltz": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Nikolaj Ehlers": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Patrick Kane": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Rasmus Dahlin": {
@@ -2929,7 +3358,9 @@
           "circa": 22500,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 29900,
+          "kambi": 10000,
+          "betmgm": 30000
         }
       },
       "Robert Thomas": {
@@ -2938,38 +3369,51 @@
           "betonline": 15000,
           "draftkings": 17000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 29900,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Roman Josi": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Roope Hintz": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Sebastian Aho": {
         "team": "",
         "prices": {
-          "betonline": 8000,
+          "betonline": 10000,
           "caesars": 7500,
           "draftkings": 10000,
-          "dazn": 9900,
-          "betano": 14900
+          "dazn": 4900,
+          "betano": 14900,
+          "kambi": 8000,
+          "betmgm": 8000
         }
       },
       "Steven Stamkos": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Tim Stutzle": {
@@ -2979,28 +3423,38 @@
           "caesars": 10000,
           "circa": 30000,
           "draftkings": 8000,
-          "dazn": 7400
+          "kambi": 7500,
+          "betmgm": 15000
         }
       },
       "Travis Konecny": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Trevor Zegras": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Victor Hedman": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 30000,
+          "dazn": 29900,
+          "betmgm": 50000
         }
       },
       "Logan Thompson": {
@@ -3045,7 +3499,10 @@
         "team": "",
         "prices": {
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 15000,
+          "dazn": 14900,
+          "betmgm": 20000
         }
       },
       "Jacob Markstrom": {
@@ -3061,7 +3518,7 @@
       "Connor Mcdavid": {
         "team": "",
         "prices": {
-          "dazn": -500
+          "dazn": -556
         }
       },
       "Nathan Mackinnon": {
@@ -3072,7 +3529,7 @@
         "team": "",
         "prices": {
           "draftkings": 15000,
-          "dazn": 9900
+          "dazn": 14900
         }
       },
       "Beckett Sennecke": {
@@ -3085,149 +3542,173 @@
       },
       "Jesper Wallstedt": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 20000
+        }
       }
     },
     "norris": {
       "Cale Makar": {
         "team": "",
         "prices": {
-          "betonline": 1200,
+          "betonline": 950,
           "caesars": 325,
           "bet365": 325,
           "circa": 225,
-          "dazn": 1200,
+          "dazn": 900,
           "draftkings": 500,
           "betano": 700,
-          "fanduel": 1200
+          "fanduel": 1200,
+          "kambi": 1100,
+          "betmgm": 1200
         }
       },
       "Quinn Hughes": {
         "team": "",
         "prices": {
-          "betonline": 220,
+          "betonline": 300,
           "caesars": 400,
           "bet365": 425,
           "circa": 400,
-          "dazn": 400,
+          "dazn": 350,
           "draftkings": 320,
           "betano": 225,
-          "fanduel": 300
+          "fanduel": 300,
+          "kambi": 275,
+          "betmgm": 400
         }
       },
       "Zach Werenski": {
         "team": "",
         "prices": {
-          "betonline": 4000,
+          "betonline": 5000,
           "caesars": 750,
           "bet365": 650,
           "circa": 550,
-          "dazn": 5900,
+          "dazn": 5400,
           "draftkings": 1500,
           "betano": 1900,
-          "fanduel": 5000
+          "fanduel": 5000,
+          "kambi": 5000,
+          "betmgm": 6600
         }
       },
       "Lane Hutson": {
         "team": "",
         "prices": {
-          "betonline": 900,
+          "betonline": 1600,
           "caesars": 850,
           "bet365": 900,
           "circa": 825,
-          "dazn": 1600,
+          "dazn": 1900,
           "draftkings": 1000,
           "betano": 850,
-          "fanduel": 1900
+          "fanduel": 1900,
+          "kambi": 1500,
+          "betmgm": 2000
         }
       },
       "Rasmus Dahlin": {
         "team": "",
         "prices": {
-          "betonline": 5000,
+          "betonline": 6000,
           "caesars": 950,
           "bet365": 1000,
           "circa": 775,
-          "dazn": 5900,
+          "dazn": 5400,
           "draftkings": 1600,
           "betano": 1900,
-          "fanduel": 5000
+          "fanduel": 5000,
+          "kambi": 5000,
+          "betmgm": 6600
         }
       },
       "Evan Bouchard": {
         "team": "",
         "prices": {
-          "betonline": -160,
+          "betonline": -225,
           "caesars": 240,
           "bet365": 275,
           "circa": 775,
-          "dazn": -238,
+          "dazn": -222,
           "draftkings": 140,
           "betano": 120,
-          "fanduel": -195
+          "fanduel": -195,
+          "kambi": -225,
+          "betmgm": -235
         }
       },
       "Moritz Seider": {
         "team": "",
         "prices": {
-          "betonline": 5000,
+          "betonline": 10000,
           "caesars": 2200,
           "bet365": 2000,
           "circa": 1400,
           "dazn": 9900,
           "draftkings": 4000,
           "betano": 3900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 12500
         }
       },
       "Matthew Schaefer": {
         "team": "",
         "prices": {
-          "betonline": 650,
+          "betonline": 1000,
           "caesars": 1500,
           "bet365": 1400,
           "circa": 1400,
-          "dazn": 1200,
+          "dazn": 1700,
           "draftkings": 1400,
           "betano": 1100,
-          "fanduel": 1900
+          "fanduel": 1900,
+          "kambi": 1500,
+          "betmgm": 1800
         }
       },
       "Jake Sanderson": {
         "team": "",
         "prices": {
-          "betonline": 5000,
+          "betonline": 8000,
           "caesars": 4000,
           "bet365": 3000,
           "circa": 2800,
           "draftkings": 3000,
           "dazn": 9900,
           "betano": 2900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Adam Fox": {
         "team": "",
         "prices": {
-          "betonline": 1800,
+          "betonline": 2000,
           "caesars": 2200,
           "bet365": 2000,
           "circa": 3300,
           "draftkings": 1600,
-          "dazn": 1900,
+          "dazn": 1600,
           "betano": 1600,
-          "fanduel": 1600
+          "fanduel": 1600,
+          "kambi": 1700,
+          "betmgm": 2000
         }
       },
       "Jackson LaCombe": {
         "team": "",
         "prices": {
-          "betonline": 3000,
+          "betonline": 4000,
           "caesars": 3200,
           "circa": 4000,
           "draftkings": 4000,
           "betano": 3900,
-          "fanduel": 3500
+          "fanduel": 3500,
+          "kambi": 3500,
+          "betmgm": 6000
         }
       },
       "Jakob Chychrun": {
@@ -3238,7 +3719,8 @@
           "circa": 5000,
           "draftkings": 5000,
           "betano": 4900,
-          "dazn": 9900
+          "dazn": 9900,
+          "betmgm": 12500
         }
       },
       "Thomas Harley": {
@@ -3248,7 +3730,8 @@
           "circa": 7500,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Miro Heiskanen": {
@@ -3261,7 +3744,9 @@
           "dazn": 9900,
           "draftkings": 5000,
           "betano": 4900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Darren Raddysh": {
@@ -3271,33 +3756,39 @@
           "caesars": 6500,
           "circa": 5900,
           "draftkings": 6000,
-          "dazn": 9900,
+          "dazn": 12400,
           "betano": 7900,
-          "fanduel": 15000
+          "fanduel": 15000,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Charlie McAvoy": {
         "team": "",
         "prices": {
-          "betonline": 7500,
+          "betonline": 10000,
           "caesars": 5000,
           "bet365": 2500,
           "circa": 15000,
           "draftkings": 4000,
           "betano": 4900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Roman Josi": {
         "team": "",
         "prices": {
-          "betonline": 10000,
+          "betonline": 3300,
           "caesars": 9000,
           "circa": 10000,
           "draftkings": 5000,
-          "dazn": 4900,
+          "dazn": 4400,
           "betano": 9900,
-          "fanduel": 2500
+          "fanduel": 2500,
+          "kambi": 2700,
+          "betmgm": 5500
         }
       },
       "Bowen Byram": {
@@ -3315,7 +3806,9 @@
           "circa": 20000,
           "draftkings": 5000,
           "betano": 7400,
-          "fanduel": 15000
+          "fanduel": 15000,
+          "dazn": 12400,
+          "betmgm": 12500
         }
       },
       "Victor Hedman": {
@@ -3326,7 +3819,9 @@
           "circa": 17500,
           "draftkings": 10000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 19900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Brandt Clarke": {
@@ -3335,7 +3830,8 @@
           "circa": 20000,
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 14900
+          "dazn": 14900,
+          "betmgm": 25000
         }
       },
       "Shea Theodore": {
@@ -3346,7 +3842,8 @@
           "circa": 30000,
           "draftkings": 12000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Brock Faber": {
@@ -3363,14 +3860,17 @@
           "caesars": 20000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 14900,
+          "betmgm": 25000
         }
       },
       "Dmitry Orlov": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Shayne Gostisbehere": {
@@ -3379,8 +3879,10 @@
           "caesars": 20000,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 9900,
-          "fanduel": 22500
+          "dazn": 14900,
+          "fanduel": 22500,
+          "kambi": 10000,
+          "betmgm": 20000
         }
       },
       "Devon Toews": {
@@ -3388,8 +3890,11 @@
         "prices": {
           "draftkings": 30000,
           "betano": 24900,
-          "dazn": 2200,
-          "fanduel": 3500
+          "dazn": 5900,
+          "fanduel": 3500,
+          "kambi": 3300,
+          "betmgm": 8000,
+          "betonline": 3300
         }
       },
       "Filip Hronek": {
@@ -3398,8 +3903,10 @@
           "circa": 30000,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900,
-          "fanduel": 30000
+          "dazn": 24900,
+          "fanduel": 30000,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Rasmus Andersson": {
@@ -3409,7 +3916,8 @@
           "circa": 30000,
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Philip Broberg": {
@@ -3417,8 +3925,9 @@
         "prices": {
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900,
-          "fanduel": 30000
+          "dazn": 24900,
+          "fanduel": 30000,
+          "betmgm": 30000
         }
       },
       "Morgan Rielly": {
@@ -3427,33 +3936,39 @@
           "caesars": 22500,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 19900,
+          "betmgm": 30000
         }
       },
       "Cam Fowler": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "John Carlson": {
         "team": "",
         "prices": {
-          "betonline": 10000,
+          "betonline": 6600,
           "caesars": 10000,
           "circa": 7500,
           "draftkings": 10000,
-          "dazn": 5900,
+          "dazn": 7400,
           "betano": 9900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Carter Yakemchuk": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900
         }
       },
       "K'Andre Miller": {
@@ -3461,7 +3976,8 @@
         "prices": {
           "caesars": 25000,
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "betmgm": 30000
         }
       },
       "Luke Hughes": {
@@ -3471,15 +3987,19 @@
           "circa": 30000,
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900,
-          "fanduel": 30000
+          "dazn": 19900,
+          "fanduel": 15000,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Gustav Forsling": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Vince Dunn": {
@@ -3489,7 +4009,8 @@
           "circa": 30000,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Dougie Hamilton": {
@@ -3498,7 +4019,9 @@
           "caesars": 20000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 19900
+          "dazn": 19900,
+          "kambi": 20000,
+          "betmgm": 25000
         }
       },
       "Erik Karlsson": {
@@ -3510,7 +4033,9 @@
           "draftkings": 8000,
           "dazn": 9900,
           "betano": 9900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Noah Dobson": {
@@ -3520,7 +4045,8 @@
           "circa": 30000,
           "draftkings": 20000,
           "betano": 19900,
-          "dazn": 19900
+          "dazn": 19900,
+          "betmgm": 30000
         }
       },
       "Artyom Levshunov": {
@@ -3528,7 +4054,8 @@
         "prices": {
           "draftkings": 30000,
           "betano": 29900,
-          "dazn": 29900
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Zayne Parekh": {
@@ -3536,14 +4063,17 @@
         "prices": {
           "draftkings": 25000,
           "betano": 24900,
-          "dazn": 24900
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Sam Dickinson": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Travis Sanheim": {
@@ -3552,7 +4082,8 @@
           "caesars": 15000,
           "draftkings": 15000,
           "betano": 14900,
-          "dazn": 14900
+          "dazn": 14900,
+          "betmgm": 20000
         }
       },
       "Mikhail Sergachev": {
@@ -3562,14 +4093,18 @@
           "caesars": 7500,
           "circa": 30000,
           "draftkings": 4000,
-          "betano": 4900
+          "betano": 4900,
+          "dazn": 5900,
+          "betmgm": 8000
         }
       },
       "Zeev Buium": {
         "team": "",
         "prices": {
           "draftkings": 30000,
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Cole Hutson": {
@@ -3579,7 +4114,9 @@
           "circa": 30000,
           "draftkings": 25000,
           "betano": 24900,
-          "fanduel": 5000
+          "fanduel": 5000,
+          "kambi": 10000,
+          "betmgm": 5000
         }
       },
       "Ryan Shea": {
@@ -3602,16 +4139,19 @@
           "betonline": 10000,
           "draftkings": 7500,
           "betano": 7400,
-          "dazn": 9900
+          "dazn": 9900,
+          "betmgm": 20000
         }
       },
       "Seth Jones": {
         "team": "",
         "prices": {
           "draftkings": 3000,
-          "dazn": 7400,
+          "dazn": 7900,
           "betano": 2900,
-          "fanduel": 10000
+          "fanduel": 10000,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Charlie Mcavoy": {
@@ -3623,17 +4163,20 @@
       "Jackson Lacombe": {
         "team": "",
         "prices": {
-          "dazn": 5900
+          "dazn": 4400
         }
       },
       "K'andre Miller": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "dazn": 29900
+        }
       },
       "Thomas Chabot": {
         "team": "",
         "prices": {
-          "fanduel": 10000
+          "fanduel": 10000,
+          "dazn": 9900
         }
       }
     },
@@ -3654,10 +4197,12 @@
           "caesars": 750,
           "circa": 825,
           "bet365": 800,
-          "dazn": 3900,
+          "dazn": 9900,
           "draftkings": 1100,
           "betano": 1200,
-          "fanduel": 10000
+          "fanduel": 25000,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Leon Draisaitl": {
@@ -3666,10 +4211,12 @@
           "caesars": 600,
           "circa": 600,
           "bet365": 550,
-          "dazn": -118,
+          "dazn": -167,
           "draftkings": 310,
           "betano": 275,
-          "fanduel": -170
+          "fanduel": -170,
+          "kambi": -182,
+          "betmgm": -175
         }
       },
       "Kirill Kaprizov": {
@@ -3678,10 +4225,12 @@
           "caesars": 450,
           "circa": 825,
           "bet365": 400,
-          "dazn": 700,
+          "dazn": 900,
           "draftkings": 330,
           "betano": 300,
-          "fanduel": 900
+          "fanduel": 1000,
+          "kambi": 900,
+          "betmgm": 1000
         }
       },
       "Jason Robertson": {
@@ -3690,10 +4239,12 @@
           "caesars": 2400,
           "circa": 1300,
           "bet365": 2200,
-          "dazn": 7400,
+          "dazn": 5900,
           "draftkings": 3000,
           "betano": 3400,
-          "fanduel": 6500
+          "fanduel": 10000,
+          "kambi": 6000,
+          "betmgm": 10000
         }
       },
       "Macklin Celebrini": {
@@ -3702,10 +4253,12 @@
           "caesars": 900,
           "circa": 675,
           "bet365": 1400,
-          "dazn": 12900,
+          "dazn": 12400,
           "draftkings": 1700,
           "betano": 2900,
-          "fanduel": 15000
+          "fanduel": 8000,
+          "kambi": 12500,
+          "betmgm": 15000
         }
       },
       "Auston Matthews": {
@@ -3714,10 +4267,12 @@
           "caesars": 750,
           "circa": 1100,
           "bet365": 750,
-          "dazn": 1600,
+          "dazn": 5900,
           "draftkings": 500,
           "betano": 500,
-          "fanduel": 3500
+          "fanduel": 8000,
+          "kambi": 2700,
+          "betmgm": 8000
         }
       },
       "Connor McDavid": {
@@ -3728,7 +4283,9 @@
           "bet365": 1000,
           "draftkings": 1400,
           "betano": 1600,
-          "fanduel": 1700
+          "fanduel": 2200,
+          "kambi": 2000,
+          "betmgm": 2500
         }
       },
       "Wyatt Johnston": {
@@ -3736,7 +4293,9 @@
         "prices": {
           "circa": 2100,
           "draftkings": 5000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Nikita Kucherov": {
@@ -3746,7 +4305,9 @@
           "circa": 2100,
           "bet365": 2500,
           "draftkings": 3500,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 9900,
+          "betmgm": 12500
         }
       },
       "Tage Thompson": {
@@ -3758,7 +4319,9 @@
           "dazn": 2400,
           "draftkings": 3500,
           "betano": 2400,
-          "fanduel": 3000
+          "fanduel": 2500,
+          "kambi": 3000,
+          "betmgm": 3000
         }
       },
       "Kyle Connor": {
@@ -3766,10 +4329,12 @@
         "prices": {
           "caesars": 1600,
           "bet365": 1800,
-          "dazn": 750,
+          "dazn": 900,
           "draftkings": 1700,
           "betano": 1400,
-          "fanduel": 1100
+          "fanduel": 1000,
+          "kambi": 1100,
+          "betmgm": 1000
         }
       },
       "Zach Hyman": {
@@ -3786,7 +4351,9 @@
           "caesars": 2500,
           "circa": 3300,
           "draftkings": 3500,
-          "betano": 3900
+          "betano": 3900,
+          "dazn": 19900,
+          "betmgm": 20000
         }
       },
       "Alex DeBrincat": {
@@ -3796,7 +4363,9 @@
           "circa": 10000,
           "bet365": 3000,
           "draftkings": 5000,
-          "betano": 7400
+          "betano": 7400,
+          "dazn": 14900,
+          "betmgm": 15000
         }
       },
       "Matthew Boldy": {
@@ -3805,9 +4374,11 @@
           "caesars": 3000,
           "circa": 3300,
           "draftkings": 4000,
-          "dazn": 9900,
+          "dazn": 14900,
           "betano": 4400,
-          "fanduel": 20000
+          "fanduel": 8000,
+          "kambi": 15000,
+          "betmgm": 15000
         }
       },
       "Cutter Gauthier": {
@@ -3815,9 +4386,11 @@
         "prices": {
           "circa": 2500,
           "draftkings": 5000,
-          "dazn": 240,
+          "dazn": 275,
           "betano": 1000,
-          "fanduel": 310
+          "fanduel": 310,
+          "kambi": 275,
+          "betmgm": 275
         }
       },
       "William Nylander": {
@@ -3826,14 +4399,17 @@
           "caesars": 3000,
           "circa": 4000,
           "draftkings": 3000,
-          "betano": 2900
+          "betano": 2900,
+          "dazn": 19900,
+          "betmgm": 20000
         }
       },
       "Morgan Geekie": {
         "team": "",
         "prices": {
           "draftkings": 10000,
-          "betano": 9900
+          "betano": 9900,
+          "dazn": 12400
         }
       },
       "Sam Reinhart": {
@@ -3841,7 +4417,9 @@
         "prices": {
           "circa": 10000,
           "draftkings": 8000,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 9900,
+          "betmgm": 15000
         }
       },
       "David Pastrnak": {
@@ -3850,7 +4428,9 @@
           "circa": 1500,
           "bet365": 3000,
           "draftkings": 3500,
-          "betano": 3400
+          "betano": 3400,
+          "dazn": 12400,
+          "betmgm": 20000
         }
       },
       "Brandon Hagel": {
@@ -3858,7 +4438,9 @@
         "prices": {
           "circa": 30000,
           "draftkings": 3000,
-          "betano": 3900
+          "betano": 3900,
+          "dazn": 7400,
+          "betmgm": 10000
         }
       },
       "Steven Stamkos": {
@@ -3867,7 +4449,9 @@
           "circa": 9000,
           "draftkings": 8000,
           "betano": 7900,
-          "fanduel": 10000
+          "fanduel": 30000,
+          "dazn": 7400,
+          "betmgm": 20000
         }
       },
       "Adrian Kempe": {
@@ -3875,7 +4459,8 @@
         "prices": {
           "circa": 15000,
           "draftkings": 10000,
-          "betano": 14900
+          "betano": 14900,
+          "dazn": 19900
         }
       },
       "Dylan Larkin": {
@@ -3890,7 +4475,8 @@
         "prices": {
           "circa": 8000,
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900
         }
       },
       "Alex Ovechkin": {
@@ -3906,14 +4492,18 @@
         "prices": {
           "circa": 30000,
           "draftkings": 12000,
-          "betano": 12400
+          "betano": 12400,
+          "dazn": 14900,
+          "betmgm": 20000
         }
       },
       "Nico Hischier": {
         "team": "",
         "prices": {
           "draftkings": 12000,
-          "betano": 12400
+          "betano": 12400,
+          "dazn": 14900,
+          "betmgm": 20000
         }
       },
       "Jake Guentzel": {
@@ -3921,9 +4511,11 @@
         "prices": {
           "circa": 30000,
           "draftkings": 8000,
-          "dazn": 14900,
+          "dazn": 8900,
           "betano": 6900,
-          "fanduel": 12500
+          "fanduel": 30000,
+          "kambi": 12500,
+          "betmgm": 10000
         }
       },
       "Mikko Rantanen": {
@@ -3931,7 +4523,9 @@
         "prices": {
           "circa": 6000,
           "draftkings": 15000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Jack Hughes": {
@@ -3940,8 +4534,10 @@
           "circa": 3200,
           "draftkings": 7000,
           "betano": 6900,
-          "dazn": 19900,
-          "fanduel": 17500
+          "dazn": 14900,
+          "fanduel": 17500,
+          "kambi": 17500,
+          "betmgm": 20000
         }
       },
       "Connor Bedard": {
@@ -3957,14 +4553,17 @@
         "prices": {
           "circa": 30000,
           "draftkings": 12000,
-          "fanduel": 22500
+          "fanduel": 6000,
+          "kambi": 17500,
+          "betmgm": 15000
         }
       },
       "Seth Jarvis": {
         "team": "",
         "prices": {
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900
         }
       },
       "Nick Suzuki": {
@@ -3979,14 +4578,16 @@
         "prices": {
           "circa": 30000,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "betmgm": 20000
         }
       },
       "Mark Scheifele": {
         "team": "",
         "prices": {
           "draftkings": 15000,
-          "betano": 24900
+          "betano": 24900,
+          "betmgm": 25000
         }
       },
       "John Tavares": {
@@ -4001,7 +4602,9 @@
         "prices": {
           "circa": 15000,
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Juraj Slafkovsky": {
@@ -4031,7 +4634,9 @@
         "prices": {
           "circa": 30000,
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Gavin McKenna": {
@@ -4046,14 +4651,16 @@
         "team": "",
         "prices": {
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900
         }
       },
       "Clayton Keller": {
         "team": "",
         "prices": {
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900
         }
       },
       "Bryan Rust": {
@@ -4075,14 +4682,18 @@
         "prices": {
           "circa": 5100,
           "draftkings": 5000,
-          "betano": 4900
+          "betano": 4900,
+          "kambi": 20000,
+          "dazn": 19900,
+          "betmgm": 20000
         }
       },
       "Bo Horvat": {
         "team": "",
         "prices": {
           "draftkings": 20000,
-          "betano": 19900
+          "betano": 19900,
+          "betmgm": 25000
         }
       },
       "Alex Tuch": {
@@ -4090,7 +4701,10 @@
         "prices": {
           "draftkings": 10000,
           "betano": 9900,
-          "fanduel": 30000
+          "fanduel": 6500,
+          "kambi": 17500,
+          "dazn": 19900,
+          "betmgm": 8000
         }
       },
       "Timo Meier": {
@@ -4134,7 +4748,8 @@
       "Leo Carlsson": {
         "team": "",
         "prices": {
-          "circa": 25000
+          "circa": 25000,
+          "betmgm": 25000
         }
       },
       "Adam Fantilli": {
@@ -4151,7 +4766,9 @@
         "team": "",
         "prices": {
           "draftkings": 6000,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 14900,
+          "betmgm": 20000
         }
       },
       "Kirill Marchenko": {
@@ -4176,7 +4793,10 @@
       },
       "Andrei Svechnikov": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "dazn": 19900,
+          "betmgm": 20000
+        }
       },
       "Anthony Mantha": {
         "team": "",
@@ -4225,7 +4845,8 @@
       "Sebastian Aho": {
         "team": "",
         "prices": {
-          "draftkings": 15000
+          "draftkings": 15000,
+          "betmgm": 20000
         }
       },
       "Nikolaj Ehlers": {
@@ -4248,7 +4869,9 @@
         "team": "",
         "prices": {
           "draftkings": 6000,
-          "betano": 5900
+          "betano": 5900,
+          "dazn": 24900,
+          "betmgm": 15000
         }
       },
       "Chris Kreider": {
@@ -4262,46 +4885,59 @@
       "Connor Mcdavid": {
         "team": "",
         "prices": {
-          "dazn": 2200
+          "dazn": 2100
         }
       },
       "Matvei Michkov": {
         "team": "",
         "prices": {
-          "betano": 4900
+          "betano": 4900,
+          "dazn": 24900,
+          "betmgm": 25000
         }
       },
       "Artturi Lehkonen": {
         "team": "",
         "prices": {
           "draftkings": 12000,
-          "dazn": 7400,
-          "fanduel": 30000
+          "dazn": 14900,
+          "fanduel": 30000,
+          "kambi": 15000,
+          "betmgm": 10000
         }
       },
       "Tim Stuetzle": {
         "team": "",
         "prices": {
-          "betano": 12400
+          "betano": 12400,
+          "dazn": 19900
         }
       },
       "Logan Cooley": {
         "team": "",
         "prices": {
-          "fanduel": 12500
+          "fanduel": 25000,
+          "kambi": 12500,
+          "betmgm": 20000
         }
       },
       "Logan Stankoven": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 20000
+        }
       },
       "Jimmy Snuggerud": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 25000
+        }
       },
       "Roman Kantserov": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 20000
+        }
       },
       "Vasily Podkolzin": {
         "team": "",
@@ -4315,9 +4951,11 @@
           "caesars": 1200,
           "bet365": 600,
           "circa": 600,
-          "dazn": 12900,
+          "dazn": 12400,
           "draftkings": 1400,
-          "betano": 2900
+          "betano": 2900,
+          "kambi": 7500,
+          "betmgm": 20000
         }
       },
       "Spencer Carbery": {
@@ -4326,9 +4964,11 @@
           "caesars": 1000,
           "bet365": 600,
           "circa": 475,
-          "dazn": 7400,
+          "dazn": 4900,
           "draftkings": 1400,
-          "betano": 1700
+          "betano": 1700,
+          "kambi": 5000,
+          "betmgm": 8000
         }
       },
       "Paul Maurice": {
@@ -4339,7 +4979,9 @@
           "circa": 650,
           "dazn": 3900,
           "draftkings": 2000,
-          "betano": 1900
+          "betano": 1900,
+          "kambi": 4000,
+          "betmgm": 4500
         }
       },
       "Mike Babcock": {
@@ -4348,9 +4990,11 @@
           "caesars": 800,
           "bet365": 1000,
           "circa": 1000,
-          "dazn": 1000,
+          "dazn": 1900,
           "draftkings": 800,
-          "betano": 500
+          "betano": 500,
+          "kambi": 1500,
+          "betmgm": 1700
         }
       },
       "Jim Hiller": {
@@ -4361,7 +5005,9 @@
           "circa": 2000,
           "dazn": 19900,
           "draftkings": 2500,
-          "betano": 3400
+          "betano": 3400,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Sheldon Keefe": {
@@ -4370,9 +5016,11 @@
           "caesars": 2500,
           "bet365": 1400,
           "circa": 1400,
-          "dazn": 1900,
+          "dazn": 900,
           "draftkings": 1200,
-          "betano": 900
+          "betano": 900,
+          "kambi": 1300,
+          "betmgm": 1000
         }
       },
       "Rick Tocchet": {
@@ -4381,9 +5029,11 @@
           "caesars": 8000,
           "bet365": 1600,
           "circa": 4500,
-          "dazn": 9900,
+          "dazn": 24900,
           "draftkings": 6000,
-          "betano": 9900
+          "betano": 9900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Martin St. Louis": {
@@ -4392,9 +5042,11 @@
           "caesars": 2500,
           "bet365": 1600,
           "circa": 2300,
-          "dazn": 1000,
+          "dazn": 1600,
           "draftkings": 2500,
-          "betano": 1600
+          "betano": 1600,
+          "kambi": 1100,
+          "betmgm": 1600
         }
       },
       "John Hynes": {
@@ -4403,9 +5055,11 @@
           "caesars": 2200,
           "bet365": 2000,
           "circa": 2200,
-          "dazn": 300,
+          "dazn": 250,
           "draftkings": 1600,
-          "betano": 900
+          "betano": 900,
+          "kambi": 225,
+          "betmgm": 250
         }
       },
       "Glen Gulutzan": {
@@ -4414,9 +5068,11 @@
           "caesars": 2500,
           "bet365": 2000,
           "circa": 2500,
-          "dazn": 3900,
+          "dazn": 4900,
           "draftkings": 2000,
-          "betano": 2400
+          "betano": 2400,
+          "kambi": 4000,
+          "betmgm": 5000
         }
       },
       "Rod Brind'Amour": {
@@ -4426,7 +5082,9 @@
           "bet365": 2000,
           "circa": 2500,
           "draftkings": 2000,
-          "betano": 1700
+          "betano": 1700,
+          "kambi": 350,
+          "betmgm": 450
         }
       },
       "Jim Montgomery": {
@@ -4437,7 +5095,9 @@
           "circa": 1800,
           "dazn": 3900,
           "draftkings": 3000,
-          "betano": 2900
+          "betano": 2900,
+          "kambi": 4000,
+          "betmgm": 3500
         }
       },
       "Peter Laviolette": {
@@ -4446,9 +5106,11 @@
           "caesars": 5000,
           "bet365": 2000,
           "circa": 3000,
-          "dazn": 12900,
+          "dazn": 9900,
           "draftkings": 6000,
-          "betano": 7900
+          "betano": 7900,
+          "kambi": 7500,
+          "betmgm": 15000
         }
       },
       "Ryan Craig": {
@@ -4459,7 +5121,9 @@
           "circa": 3500,
           "dazn": 3400,
           "draftkings": 1500,
-          "betano": 1700
+          "betano": 1700,
+          "kambi": 4000,
+          "betmgm": 3500
         }
       },
       "Mike Sullivan": {
@@ -4470,7 +5134,9 @@
           "circa": 1800,
           "dazn": 2900,
           "draftkings": 1100,
-          "betano": 1600
+          "betano": 1600,
+          "kambi": 3000,
+          "betmgm": 4000
         }
       },
       "Andre Tourigny": {
@@ -4481,7 +5147,9 @@
           "circa": 3500,
           "dazn": 2900,
           "draftkings": 1000,
-          "betano": 900
+          "betano": 900,
+          "kambi": 3000,
+          "betmgm": 3500
         }
       },
       "Rick Bowness": {
@@ -4490,9 +5158,11 @@
           "caesars": 3500,
           "bet365": 2500,
           "circa": 2200,
-          "dazn": 9900,
+          "dazn": 19900,
           "draftkings": 3500,
-          "betano": 4900
+          "betano": 4900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Peter DeBoer": {
@@ -4502,7 +5172,9 @@
           "bet365": 2800,
           "circa": 3000,
           "draftkings": 3500,
-          "betano": 3400
+          "betano": 3400,
+          "kambi": 4000,
+          "betmgm": 5000
         }
       },
       "Lindy Ruff": {
@@ -4511,9 +5183,11 @@
           "caesars": 3000,
           "bet365": 3000,
           "circa": 4000,
-          "dazn": 9900,
+          "dazn": 19900,
           "draftkings": 3500,
-          "betano": 3400
+          "betano": 3400,
+          "kambi": 7500,
+          "betmgm": 20000
         }
       },
       "Jared Bednar": {
@@ -4522,9 +5196,11 @@
           "caesars": 3500,
           "bet365": 3500,
           "circa": 3500,
-          "dazn": 3900,
+          "dazn": 5900,
           "draftkings": 3000,
-          "betano": 3900
+          "betano": 3900,
+          "kambi": 5000,
+          "betmgm": 4000
         }
       },
       "Travis Green": {
@@ -4533,9 +5209,11 @@
           "caesars": 700,
           "bet365": 4000,
           "circa": 4000,
-          "dazn": 250,
+          "dazn": 200,
           "draftkings": 650,
-          "betano": 600
+          "betano": 600,
+          "kambi": 250,
+          "betmgm": 210
         }
       },
       "Jon Cooper": {
@@ -4544,9 +5222,11 @@
           "caesars": 5000,
           "bet365": 5000,
           "circa": 4000,
-          "dazn": 5900,
+          "dazn": 9900,
           "draftkings": 4500,
-          "betano": 4400
+          "betano": 4400,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Andrew Brunette": {
@@ -4555,9 +5235,11 @@
           "caesars": 5000,
           "bet365": 5000,
           "circa": 2200,
-          "dazn": 2900,
+          "dazn": 1600,
           "draftkings": 5000,
-          "betano": 6400
+          "betano": 6400,
+          "kambi": 1500,
+          "betmgm": 1600
         }
       },
       "Marco Sturm": {
@@ -4566,9 +5248,11 @@
           "caesars": 800,
           "bet365": 6000,
           "circa": 7000,
-          "dazn": 550,
+          "dazn": 800,
           "draftkings": 450,
-          "betano": 300
+          "betano": 300,
+          "kambi": 800,
+          "betmgm": 800
         }
       },
       "Scott Arniel": {
@@ -4579,7 +5263,9 @@
           "circa": 4000,
           "dazn": 2900,
           "draftkings": 1700,
-          "betano": 4900
+          "betano": 4900,
+          "kambi": 2700,
+          "betmgm": 3500
         }
       },
       "Joel Quenneville": {
@@ -4588,9 +5274,11 @@
           "caesars": 4500,
           "bet365": 7500,
           "circa": 7000,
-          "dazn": 9900,
+          "dazn": 19900,
           "draftkings": 6000,
-          "betano": 5900
+          "betano": 5900,
+          "kambi": 10000,
+          "betmgm": 20000
         }
       },
       "Dan Muse": {
@@ -4599,9 +5287,11 @@
           "caesars": 3500,
           "bet365": 7500,
           "circa": 7900,
-          "dazn": 9900,
+          "dazn": 19900,
           "draftkings": 5000,
-          "betano": 7900
+          "betano": 7900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Jeff Blashill": {
@@ -4612,7 +5302,9 @@
           "circa": 5000,
           "dazn": 19900,
           "draftkings": 5000,
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Lane Lambert": {
@@ -4621,9 +5313,11 @@
           "caesars": 3500,
           "bet365": 10000,
           "circa": 7900,
-          "dazn": 5900,
+          "dazn": 4900,
           "draftkings": 2000,
-          "betano": 1900
+          "betano": 1900,
+          "kambi": 5000,
+          "betmgm": 5500
         }
       },
       "Todd McLellan": {
@@ -4633,7 +5327,9 @@
           "bet365": 10000,
           "circa": 5000,
           "draftkings": 8000,
-          "betano": 9900
+          "betano": 9900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Manny Malhotra": {
@@ -4644,7 +5340,9 @@
           "circa": 10000,
           "dazn": 19900,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 10000,
+          "betmgm": 25000
         }
       },
       "Ryan Huska": {
@@ -4653,27 +5351,29 @@
           "caesars": 20000,
           "bet365": 15000,
           "circa": 10000,
-          "dazn": 5900,
+          "dazn": 7900,
           "draftkings": 15000,
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Rod Brind'amour": {
         "team": "",
         "prices": {
-          "dazn": 450
+          "dazn": 400
         }
       },
       "Peter Deboer": {
         "team": "",
         "prices": {
-          "dazn": 4900
+          "dazn": 3900
         }
       },
       "Todd Mclellan": {
         "team": "",
         "prices": {
-          "dazn": 9900
+          "dazn": 24900
         }
       }
     },
@@ -4682,15 +5382,19 @@
         "team": "",
         "prices": {
           "caesars": -135,
-          "betano": -769
+          "betano": -769,
+          "kambi": -1430,
+          "betmgm": -1600
         }
       },
       "Nikita Kucherov": {
         "team": "",
         "prices": {
           "caesars": 475,
-          "dazn": 2900,
-          "betano": 900
+          "dazn": 4900,
+          "betano": 900,
+          "kambi": 7500,
+          "betmgm": 5000
         }
       },
       "Nathan MacKinnon": {
@@ -4704,148 +5408,191 @@
         "team": "",
         "prices": {
           "caesars": 1000,
-          "dazn": 7400,
-          "betano": 2400
+          "dazn": 14900,
+          "betano": 2400,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Leon Draisaitl": {
         "team": "",
         "prices": {
           "caesars": 1000,
-          "dazn": 900,
-          "betano": 800
+          "dazn": 700,
+          "betano": 800,
+          "kambi": 700,
+          "betmgm": 800
         }
       },
       "David Pastrnak": {
         "team": "",
         "prices": {
           "caesars": 3000,
-          "dazn": 7400,
-          "betano": 4900
+          "dazn": 14900,
+          "betano": 4900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Kirill Kaprizov": {
         "team": "",
         "prices": {
           "caesars": 2500,
-          "dazn": 1200,
-          "betano": 2400
+          "dazn": 2200,
+          "betano": 2400,
+          "kambi": 2300,
+          "betmgm": 2500
         }
       },
       "Jack Eichel": {
         "team": "",
         "prices": {
           "caesars": 1000,
-          "dazn": 4900,
-          "betano": 1900
+          "dazn": 19900,
+          "betano": 1900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Jason Robertson": {
         "team": "",
         "prices": {
           "caesars": 5000,
-          "dazn": 14900,
-          "betano": 14900
+          "dazn": 24900,
+          "betano": 14900,
+          "kambi": 17500,
+          "betmgm": 30000
         }
       },
       "Kyle Connor": {
         "team": "",
         "prices": {
           "dazn": 14900,
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 17500,
+          "betmgm": 15000
         }
       },
       "Mitchell Marner": {
         "team": "",
         "prices": {
           "caesars": 5000,
-          "dazn": 9900,
-          "betano": 12400
+          "dazn": 24900,
+          "betano": 12400,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Cale Makar": {
         "team": "",
         "prices": {
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 15000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "William Nylander": {
         "team": "",
         "prices": {
           "caesars": 4000,
-          "dazn": 14900,
-          "betano": 7900
+          "dazn": 19900,
+          "betano": 7900,
+          "kambi": 15000,
+          "betmgm": 20000
         }
       },
       "Auston Matthews": {
         "team": "",
         "prices": {
           "caesars": 4000,
-          "dazn": 4900,
-          "betano": 3900
+          "dazn": 19900,
+          "betano": 3900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Nick Suzuki": {
         "team": "",
         "prices": {
           "caesars": 3500,
-          "betano": 24900
+          "betano": 24900,
+          "kambi": 10000,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Mikko Rantanen": {
         "team": "",
         "prices": {
           "dazn": 14900,
-          "betano": 12400
+          "betano": 12400,
+          "kambi": 15000,
+          "betmgm": 20000
         }
       },
       "Clayton Keller": {
         "team": "",
         "prices": {
           "dazn": 14900,
-          "betano": 12400
+          "betano": 12400,
+          "kambi": 10000,
+          "betmgm": 20000
         }
       },
       "Jake Guentzel": {
         "team": "",
         "prices": {
-          "betano": 14900
+          "betano": 14900,
+          "kambi": 17500,
+          "dazn": 14900,
+          "betmgm": 30000
         }
       },
       "Jack Hughes": {
         "team": "",
         "prices": {
           "caesars": 3500,
-          "dazn": 3400,
-          "betano": 4900
+          "dazn": 14900,
+          "betano": 4900,
+          "kambi": 10000,
+          "betmgm": 10000
         }
       },
       "Quinn Hughes": {
         "team": "",
         "prices": {
-          "dazn": 7400,
-          "betano": 14900
+          "dazn": 9900,
+          "betano": 14900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Martin Necas": {
         "team": "",
         "prices": {
           "dazn": 14900,
-          "betano": 14900
+          "betano": 14900,
+          "betmgm": 20000
         }
       },
       "Matthew Tkachuk": {
         "team": "",
         "prices": {
           "caesars": 6500,
-          "dazn": 7400,
-          "betano": 7900
+          "dazn": 14900,
+          "betano": 7900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Cole Caufield": {
         "team": "",
         "prices": {
-          "betano": 19900
+          "betano": 19900,
+          "kambi": 20000,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Rasmus Dahlin": {
@@ -4857,13 +5604,16 @@
       "Lane Hutson": {
         "team": "",
         "prices": {
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Robert Thomas": {
         "team": "",
         "prices": {
-          "betano": 14900
+          "betano": 14900,
+          "betmgm": 30000
         }
       },
       "Zach Werenski": {
@@ -4875,32 +5625,44 @@
       "Jesper Bratt": {
         "team": "",
         "prices": {
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Sam Reinhart": {
         "team": "",
         "prices": {
-          "betano": 24900
+          "betano": 24900,
+          "kambi": 35000,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Brandon Hagel": {
         "team": "",
         "prices": {
           "dazn": 14900,
-          "betano": 19900
+          "betano": 19900,
+          "betmgm": 20000
         }
       },
       "Matthew Boldy": {
         "team": "",
         "prices": {
-          "betano": 24900
+          "betano": 24900,
+          "kambi": 35000,
+          "dazn": 24900,
+          "betmgm": 25000
         }
       },
       "Mark Scheifele": {
         "team": "",
         "prices": {
-          "betano": 24900
+          "betano": 24900,
+          "kambi": 25000,
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Dylan Larkin": {
@@ -4910,33 +5672,42 @@
       "Sidney Crosby": {
         "team": "",
         "prices": {
-          "betano": 29900
+          "betano": 29900,
+          "kambi": 35000
         }
       },
       "Wyatt Johnston": {
         "team": "",
         "prices": {
-          "betano": 24900
+          "betano": 24900,
+          "dazn": 24900
         }
       },
       "Leo Carlsson": {
         "team": "",
         "prices": {
-          "dazn": 9900,
-          "betano": 12400
+          "dazn": 14900,
+          "betano": 12400,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Sebastian Aho": {
         "team": "",
         "prices": {
-          "dazn": 7400,
-          "betano": 14900
+          "dazn": 14900,
+          "betano": 14900,
+          "kambi": 10000,
+          "betmgm": 15000
         }
       },
       "Tage Thompson": {
         "team": "",
         "prices": {
-          "betano": 19900
+          "betano": 19900,
+          "kambi": 35000,
+          "dazn": 19900,
+          "betmgm": 25000
         }
       },
       "Brayden Point": {
@@ -4947,23 +5718,32 @@
       },
       "Steven Stamkos": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 30000
+        }
       },
       "Artemi Panarin": {
         "team": "",
         "prices": {
-          "betano": 24900
+          "betano": 24900,
+          "kambi": 20000,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Nikolaj Ehlers": {
         "team": "",
         "prices": {
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Adam Fox": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 30000
+        }
       },
       "Nico Hischier": {
         "team": "",
@@ -4971,7 +5751,10 @@
       },
       "Cutter Gauthier": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "kambi": 15000,
+          "betmgm": 20000
+        }
       },
       "Morgan Geekie": {
         "team": "",
@@ -4980,7 +5763,9 @@
       "Alex DeBrincat": {
         "team": "",
         "prices": {
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Connor Bedard": {
@@ -4997,12 +5782,17 @@
       },
       "Tim Stutzle": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "kambi": 15000,
+          "betmgm": 20000
+        }
       },
       "Drake Batherson": {
         "team": "",
         "prices": {
-          "betano": 24900
+          "betano": 24900,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Alex Tuch": {
@@ -5058,7 +5848,9 @@
       "Mika Zibanejad": {
         "team": "",
         "prices": {
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Mathew Barzal": {
@@ -5075,13 +5867,17 @@
         "team": "",
         "prices": {
           "dazn": 14900,
-          "betano": 24900
+          "betano": 24900,
+          "kambi": 25000,
+          "betmgm": 30000
         }
       },
       "Filip Forsberg": {
         "team": "",
         "prices": {
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 24900,
+          "betmgm": 30000
         }
       },
       "Dylan Guenther": {
@@ -5095,7 +5891,9 @@
       "Lucas Raymond": {
         "team": "",
         "prices": {
-          "betano": 29900
+          "betano": 29900,
+          "dazn": 29900,
+          "betmgm": 30000
         }
       },
       "Adam Fantilli": {
@@ -5134,12 +5932,16 @@
       },
       "Logan Cooley": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 30000
+        }
       },
       "Mark Stone": {
         "team": "",
         "prices": {
-          "betano": 19900
+          "betano": 19900,
+          "dazn": 19900,
+          "betmgm": 30000
         }
       },
       "Matthew Coronato": {
@@ -5153,14 +5955,16 @@
       "Evan Bouchard": {
         "team": "",
         "prices": {
-          "dazn": 3900,
-          "betano": 14900
+          "dazn": 9900,
+          "betano": 14900,
+          "kambi": 7500,
+          "betmgm": 10000
         }
       },
       "Connor Mcdavid": {
         "team": "",
         "prices": {
-          "dazn": -1429
+          "dazn": -1250
         }
       },
       "Nathan Mackinnon": {
@@ -5176,7 +5980,9 @@
       },
       "Beckett Sennecke": {
         "team": "",
-        "prices": {}
+        "prices": {
+          "betmgm": 20000
+        }
       }
     },
     "selke": {
@@ -5329,90 +6135,97 @@
   "playoffs": {
     "Anaheim Ducks": {
       "yes": {
-        "fanduel": 230,
-        "betonline": 275,
+        "fanduel": 215,
+        "betonline": 225,
         "caesars": -110,
         "bet365": -115,
         "circa": 140,
         "betano": -118,
         "draftkings": 130,
         "kambi": 230,
-        "betmgm": 225
+        "betmgm": 225,
+        "dazn": 230
       },
       "no": {
-        "betonline": -350,
+        "betonline": -285,
         "caesars": -110,
         "bet365": -105,
         "circa": -170,
         "betano": -111,
         "draftkings": -165,
-        "fanduel": -310,
+        "fanduel": -290,
         "kambi": -335,
-        "betmgm": -285
+        "betmgm": -285,
+        "dazn": -333
       }
     },
     "Boston Bruins": {
       "yes": {
-        "fanduel": -196,
-        "betonline": -160,
+        "fanduel": -200,
+        "betonline": -175,
         "caesars": -105,
         "bet365": 100,
         "circa": -125,
         "betano": -250,
         "draftkings": -160,
         "kambi": -143,
-        "betmgm": -175
+        "betmgm": -175,
+        "dazn": -182
       },
       "no": {
-        "betonline": 130,
+        "betonline": 145,
         "caesars": -115,
         "bet365": -130,
         "circa": -105,
         "betano": 180,
         "draftkings": 125,
-        "fanduel": 152,
+        "fanduel": 154,
         "kambi": 107,
-        "betmgm": 140
+        "betmgm": 140,
+        "dazn": 135
       }
     },
     "Buffalo Sabres": {
       "yes": {
-        "fanduel": 162,
-        "betonline": 120,
+        "fanduel": 172,
+        "betonline": 150,
         "caesars": -120,
         "bet365": -115,
         "circa": -120,
         "betano": 100,
         "draftkings": -125,
         "kambi": 115,
-        "betmgm": 180
+        "betmgm": 170,
+        "dazn": 150
       },
       "no": {
-        "betonline": -150,
+        "betonline": -180,
         "caesars": 100,
         "bet365": -105,
         "circa": -110,
         "betano": -133,
         "draftkings": 100,
-        "fanduel": -210,
+        "fanduel": -225,
         "kambi": -155,
-        "betmgm": -225
+        "betmgm": -210,
+        "dazn": -200
       }
     },
     "Calgary Flames": {
       "yes": {
         "fanduel": 1400,
-        "betonline": 1200,
+        "betonline": 1400,
         "caesars": 1600,
         "bet365": 1800,
         "circa": 925,
         "betano": 1000,
         "draftkings": 900,
         "kambi": 900,
-        "betmgm": 1500
+        "betmgm": 1500,
+        "dazn": 1400
       },
       "no": {
-        "betonline": -2500,
+        "betonline": -3000,
         "caesars": -6000,
         "bet365": -15000,
         "circa": -1500,
@@ -5442,7 +6255,8 @@
         "betano": 1400,
         "draftkings": 2200,
         "fanduel": 8000,
-        "kambi": 1300
+        "kambi": 1300,
+        "dazn": 7400
       }
     },
     "Chicago Blackhawks": {
@@ -5453,7 +6267,8 @@
         "circa": 1850,
         "betano": 1400,
         "draftkings": 1200,
-        "kambi": 2700
+        "kambi": 2700,
+        "betmgm": 4000
       },
       "no": {
         "betonline": -10000,
@@ -5467,13 +6282,15 @@
     },
     "Colorado Avalanche": {
       "yes": {
-        "fanduel": -7000,
+        "fanduel": -10000,
         "betonline": -2000,
         "caesars": -2800,
         "bet365": -1500,
         "circa": -2100,
         "betano": -5000,
-        "draftkings": -3000
+        "draftkings": -3000,
+        "kambi": -3335,
+        "betmgm": -10000
       },
       "no": {
         "betonline": 1000,
@@ -5482,32 +6299,41 @@
         "circa": 1150,
         "betano": 1000,
         "draftkings": 1000,
-        "fanduel": 1500
+        "fanduel": 1700,
+        "kambi": 900,
+        "dazn": 1400,
+        "betmgm": 2000
       }
     },
     "Columbus Blue Jackets": {
       "yes": {
-        "fanduel": 390,
-        "betonline": 450,
+        "fanduel": 370,
+        "betonline": 375,
         "caesars": 260,
         "bet365": 250,
         "circa": 275,
         "betano": 300,
-        "draftkings": 330
+        "draftkings": 330,
+        "kambi": 375,
+        "dazn": 365,
+        "betmgm": 400
       },
       "no": {
-        "betonline": -700,
+        "betonline": -550,
         "caesars": -330,
         "bet365": -340,
         "circa": -350,
         "betano": -455,
         "draftkings": -450,
-        "fanduel": -590
+        "fanduel": -560,
+        "kambi": -625,
+        "dazn": -588,
+        "betmgm": -550
       }
     },
     "Dallas Stars": {
       "yes": {
-        "fanduel": -1100,
+        "fanduel": -1200,
         "betonline": -1200,
         "caesars": -500,
         "bet365": -450,
@@ -5515,7 +6341,8 @@
         "betano": -909,
         "draftkings": -600,
         "betmgm": -1400,
-        "kambi": -1250
+        "kambi": -1250,
+        "dazn": -1429
       },
       "no": {
         "betonline": 650,
@@ -5526,23 +6353,25 @@
         "draftkings": 400,
         "betmgm": 825,
         "fanduel": 630,
-        "kambi": 575
+        "kambi": 575,
+        "dazn": 650
       }
     },
     "Detroit Red Wings": {
       "yes": {
-        "fanduel": 2000,
-        "betonline": 1500,
+        "fanduel": 2500,
+        "betonline": 2000,
         "caesars": 525,
         "bet365": 550,
         "circa": 475,
         "betano": 900,
         "draftkings": 800,
         "betmgm": 2500,
-        "kambi": 1200
+        "kambi": 1200,
+        "dazn": 1900
       },
       "no": {
-        "betonline": -4000,
+        "betonline": -10000,
         "caesars": -800,
         "bet365": -900,
         "circa": -645,
@@ -5571,56 +6400,61 @@
         "circa": 2500,
         "betano": 1200,
         "draftkings": 2200,
-        "fanduel": 3500,
-        "kambi": 1300
+        "fanduel": 3000,
+        "kambi": 1300,
+        "dazn": 3400
       }
     },
     "Florida Panthers": {
       "yes": {
         "fanduel": -850,
-        "betonline": -750,
+        "betonline": -900,
         "caesars": -525,
         "bet365": -500,
         "circa": -415,
         "betano": -286,
         "draftkings": -400,
         "kambi": -1250,
-        "betmgm": -750
+        "betmgm": -800,
+        "dazn": -1000
       },
       "no": {
-        "betonline": 475,
+        "betonline": 550,
         "caesars": 375,
         "bet365": 350,
         "circa": 325,
         "betano": 205,
         "draftkings": 300,
-        "fanduel": 480,
+        "fanduel": 500,
         "kambi": 575,
-        "betmgm": 500
+        "betmgm": 550,
+        "dazn": 520
       }
     },
     "Los Angeles Kings": {
       "yes": {
-        "fanduel": -138,
-        "betonline": -120,
+        "fanduel": -130,
+        "betonline": -140,
         "caesars": 125,
         "bet365": -105,
         "circa": -110,
         "betano": 108,
         "draftkings": 105,
         "kambi": -143,
-        "betmgm": -145
+        "betmgm": -145,
+        "dazn": -143
       },
       "no": {
-        "betonline": -110,
+        "betonline": 110,
         "caesars": -150,
         "bet365": -115,
         "circa": -120,
         "betano": -143,
         "draftkings": -135,
-        "fanduel": 108,
+        "fanduel": 102,
         "kambi": 108,
-        "betmgm": 118
+        "betmgm": 120,
+        "dazn": 108
       }
     },
     "Minnesota Wild": {
@@ -5642,24 +6476,26 @@
         "betano": 1300,
         "draftkings": 1100,
         "betmgm": 4000,
-        "fanduel": 4000,
-        "kambi": 1500
+        "fanduel": 3500,
+        "kambi": 1500,
+        "dazn": 3900
       }
     },
     "Montreal Canadiens": {
       "yes": {
         "fanduel": -265,
-        "betonline": -325,
+        "betonline": -260,
         "caesars": -145,
         "bet365": -140,
         "circa": -200,
         "betano": -286,
         "draftkings": -210,
         "kambi": -335,
-        "betmgm": -300
+        "betmgm": -300,
+        "dazn": -278
       },
       "no": {
-        "betonline": 250,
+        "betonline": 200,
         "caesars": 120,
         "bet365": 110,
         "circa": 165,
@@ -5667,31 +6503,34 @@
         "draftkings": 165,
         "fanduel": 200,
         "kambi": 235,
-        "betmgm": 240
+        "betmgm": 240,
+        "dazn": 200
       }
     },
     "Nashville Predators": {
       "yes": {
-        "fanduel": -136,
-        "betonline": -135,
+        "fanduel": -125,
+        "betonline": -130,
         "caesars": 250,
         "bet365": 225,
         "circa": 175,
         "betano": 135,
         "draftkings": 230,
         "kambi": -134,
-        "betmgm": -125
+        "betmgm": -125,
+        "dazn": -125
       },
       "no": {
-        "betonline": 105,
+        "betonline": 100,
         "caesars": -325,
         "bet365": -300,
         "circa": -215,
         "betano": -182,
         "draftkings": -295,
-        "fanduel": 106,
+        "fanduel": -102,
         "kambi": 100,
-        "betmgm": 100
+        "betmgm": 105,
+        "dazn": -105
       }
     },
     "New Jersey Devils": {
@@ -5703,7 +6542,8 @@
         "circa": -485,
         "betano": -1250,
         "draftkings": -575,
-        "betmgm": -10000
+        "betmgm": -10000,
+        "kambi": -10000
       },
       "no": {
         "betonline": 1400,
@@ -5713,63 +6553,78 @@
         "betano": 600,
         "draftkings": 390,
         "fanduel": 3000,
-        "betmgm": 2500
+        "betmgm": 2500,
+        "kambi": 1100,
+        "dazn": 2900
       }
     },
     "New York Islanders": {
       "yes": {
-        "fanduel": 190,
-        "betonline": 185,
+        "fanduel": 186,
+        "betonline": 190,
         "caesars": 280,
         "bet365": 275,
         "circa": 305,
         "betano": 365,
-        "draftkings": 310
+        "draftkings": 310,
+        "kambi": 200,
+        "dazn": 200,
+        "betmgm": 200
       },
       "no": {
-        "betonline": -225,
+        "betonline": -230,
         "caesars": -370,
         "bet365": -380,
         "circa": -390,
         "betano": -588,
         "draftkings": -425,
-        "fanduel": -250
+        "fanduel": -245,
+        "kambi": -278,
+        "dazn": -278,
+        "betmgm": -250
       }
     },
     "New York Rangers": {
       "yes": {
-        "fanduel": 176,
-        "betonline": 145,
+        "fanduel": 190,
+        "betonline": 185,
         "caesars": 150,
         "bet365": 135,
         "circa": 285,
         "betano": 150,
-        "draftkings": 220
+        "draftkings": 220,
+        "kambi": 185,
+        "dazn": 180,
+        "betmgm": 200
       },
       "no": {
-        "betonline": -175,
+        "betonline": -225,
         "caesars": -180,
         "bet365": -170,
         "circa": -360,
         "betano": -200,
         "draftkings": -285,
-        "fanduel": -230
+        "fanduel": -250,
+        "kambi": -265,
+        "dazn": -250,
+        "betmgm": -250
       }
     },
     "Ottawa Senators": {
       "yes": {
         "fanduel": -2200,
-        "betonline": -1000,
+        "betonline": -2000,
         "caesars": -220,
         "bet365": -180,
         "circa": -165,
         "betano": -200,
         "draftkings": -150,
         "kambi": -1250,
-        "betmgm": -1400
+        "betmgm": -2000,
+        "dazn": -3333
       },
       "no": {
-        "betonline": 600,
+        "betonline": 1000,
         "caesars": 175,
         "bet365": 140,
         "circa": 135,
@@ -5777,7 +6632,8 @@
         "draftkings": 120,
         "fanduel": 870,
         "kambi": 600,
-        "betmgm": 800
+        "betmgm": 1000,
+        "dazn": 900
       }
     },
     "Philadelphia Flyers": {
@@ -5790,7 +6646,8 @@
         "betano": 1000,
         "draftkings": 550,
         "kambi": 1400,
-        "betmgm": 1500
+        "betmgm": 1500,
+        "dazn": 1400
       },
       "no": {
         "betonline": -3000,
@@ -5799,7 +6656,7 @@
         "circa": -645,
         "betano": -5000,
         "draftkings": -1000,
-        "fanduel": -7000,
+        "fanduel": -6000,
         "kambi": -10000,
         "betmgm": -5000
       }
@@ -5807,17 +6664,18 @@
     "Pittsburgh Penguins": {
       "yes": {
         "fanduel": 1100,
-        "betonline": 1000,
+        "betonline": 1200,
         "caesars": 230,
         "bet365": 270,
         "circa": 240,
         "betano": 400,
         "draftkings": 360,
         "kambi": 1300,
-        "betmgm": 1500
+        "betmgm": 1500,
+        "dazn": 1200
       },
       "no": {
-        "betonline": -2000,
+        "betonline": -2500,
         "caesars": -290,
         "bet365": -370,
         "circa": -300,
@@ -5830,7 +6688,7 @@
     },
     "San Jose Sharks": {
       "yes": {
-        "fanduel": 870,
+        "fanduel": 800,
         "betonline": 800,
         "caesars": -105,
         "bet365": -105,
@@ -5838,7 +6696,8 @@
         "betano": 300,
         "draftkings": 130,
         "kambi": 700,
-        "betmgm": 900
+        "betmgm": 1000,
+        "dazn": 900
       },
       "no": {
         "betonline": -1600,
@@ -5847,14 +6706,15 @@
         "circa": -190,
         "betano": -455,
         "draftkings": -160,
-        "fanduel": -2500,
+        "fanduel": -1800,
         "kambi": -1667,
-        "betmgm": -1600
+        "betmgm": -2000,
+        "dazn": -3333
       }
     },
     "Seattle Kraken": {
       "yes": {
-        "fanduel": 340,
+        "fanduel": 350,
         "betonline": 325,
         "caesars": 200,
         "bet365": 200,
@@ -5862,7 +6722,8 @@
         "betano": 215,
         "draftkings": 195,
         "kambi": 300,
-        "betmgm": 275
+        "betmgm": 310,
+        "dazn": 320
       },
       "no": {
         "betonline": -450,
@@ -5871,58 +6732,67 @@
         "circa": -300,
         "betano": -303,
         "draftkings": -255,
-        "fanduel": -500,
+        "fanduel": -520,
         "kambi": -455,
-        "betmgm": -350
+        "betmgm": -400,
+        "dazn": -500
       }
     },
     "St. Louis Blues": {
       "yes": {
-        "fanduel": -113,
-        "betonline": 115,
+        "fanduel": -122,
+        "betonline": -115,
         "caesars": 200,
         "bet365": 210,
         "circa": 135,
         "betano": 180,
         "draftkings": 125,
         "betmgm": -118,
-        "kambi": 110
+        "kambi": 110,
+        "dazn": -115
       },
       "no": {
-        "betonline": -145,
+        "betonline": -115,
         "caesars": -250,
         "bet365": -280,
         "circa": -165,
         "betano": -250,
         "draftkings": -160,
-        "fanduel": -113,
+        "fanduel": -104,
         "betmgm": -102,
-        "kambi": -148
+        "kambi": -148,
+        "dazn": -115
       }
     },
     "Tampa Bay Lightning": {
       "yes": {
-        "fanduel": -1400,
-        "betonline": -2000,
+        "fanduel": -1600,
+        "betonline": -1800,
         "caesars": -900,
         "bet365": -750,
         "circa": -635,
         "betano": -1000,
-        "draftkings": -450
+        "draftkings": -450,
+        "kambi": -2000,
+        "dazn": -2500,
+        "betmgm": -2000
       },
       "no": {
-        "betonline": 1000,
+        "betonline": 900,
         "caesars": 600,
         "bet365": 475,
         "circa": 470,
         "betano": 520,
         "draftkings": 330,
-        "fanduel": 700
+        "fanduel": 750,
+        "kambi": 760,
+        "dazn": 800,
+        "betmgm": 1000
       }
     },
     "Toronto Maple Leafs": {
       "yes": {
-        "fanduel": 800,
+        "fanduel": 830,
         "betonline": 800,
         "caesars": 100,
         "bet365": 105,
@@ -5930,7 +6800,8 @@
         "betano": 200,
         "draftkings": 120,
         "kambi": 900,
-        "betmgm": 900
+        "betmgm": 1000,
+        "dazn": 800
       },
       "no": {
         "betonline": -1600,
@@ -5939,9 +6810,10 @@
         "circa": -170,
         "betano": -278,
         "draftkings": -150,
-        "fanduel": -1800,
+        "fanduel": -2000,
         "kambi": -5000,
-        "betmgm": -1600
+        "betmgm": -2000,
+        "dazn": -2500
       }
     },
     "Vancouver Canucks": {
@@ -5982,75 +6854,86 @@
         "betano": 1400,
         "draftkings": 1000,
         "fanduel": 2000,
-        "kambi": 1300
+        "kambi": 1300,
+        "dazn": 1900
       }
     },
     "Washington Capitals": {
       "yes": {
-        "fanduel": -196,
-        "betonline": -170,
+        "fanduel": -200,
+        "betonline": -190,
         "caesars": -500,
         "bet365": -450,
         "circa": -350,
         "betano": -333,
-        "draftkings": -370
+        "draftkings": -370,
+        "kambi": -200,
+        "dazn": -200,
+        "betmgm": -190
       },
       "no": {
-        "betonline": 140,
+        "betonline": 155,
         "caesars": 370,
         "bet365": 320,
         "circa": 275,
         "betano": 230,
         "draftkings": 275,
-        "fanduel": 146
+        "fanduel": 154,
+        "kambi": 150,
+        "dazn": 150,
+        "betmgm": 155
       }
     },
     "Winnipeg Jets": {
       "yes": {
-        "fanduel": 250,
-        "betonline": 200,
+        "fanduel": 215,
+        "betonline": 275,
         "caesars": 200,
         "bet365": 190,
         "circa": 295,
         "betano": 320,
         "draftkings": 370,
         "betmgm": 260,
-        "kambi": 210
+        "kambi": 210,
+        "dazn": 275
       },
       "no": {
-        "betonline": -260,
+        "betonline": -350,
         "caesars": -250,
         "bet365": -250,
         "circa": -375,
         "betano": -500,
         "draftkings": -525,
-        "fanduel": -330,
+        "fanduel": -290,
         "betmgm": -325,
-        "kambi": -295
+        "kambi": -295,
+        "dazn": -400
       }
     },
     "Utah Mammoth": {
       "yes": {
-        "fanduel": -310,
-        "betonline": -350,
+        "fanduel": -265,
+        "betonline": -325,
         "caesars": -620,
         "bet365": -600,
         "circa": -440,
         "betano": -667,
         "draftkings": -500,
         "kambi": -400,
-        "betmgm": -300
+        "betmgm": -300,
+        "dazn": -357
       },
       "no": {
-        "betonline": 275,
+        "betonline": 250,
         "caesars": 420,
         "bet365": 400,
         "circa": 345,
         "betano": 400,
         "draftkings": 360,
-        "fanduel": 230,
+        "fanduel": 200,
         "kambi": 275,
-        "betmgm": 240
+        "betmgm": 240,
+        "dazn": 250
       }
     }
   },
@@ -6059,7 +6942,7 @@
   "to_win": {
     "conference": {
       "Boston Bruins": {
-        "pinnacle": 1554,
+        "pinnacle": 1555,
         "fanduel": 2000,
         "kambi": 2000,
         "betmgm": 2200,
@@ -6074,7 +6957,7 @@
         "kalshi": 1775
       },
       "Buffalo Sabres": {
-        "pinnacle": 2543,
+        "pinnacle": 2545,
         "fanduel": 3000,
         "kambi": 3000,
         "betmgm": 3500,
@@ -6086,11 +6969,11 @@
         "bet365": 1600,
         "draftkings": 1800,
         "dazn": 2900,
-        "kalshi": 2243
+        "kalshi": 4579
       },
       "Carolina Hurricanes": {
-        "pinnacle": 276,
-        "fanduel": 220,
+        "pinnacle": 275,
+        "fanduel": 210,
         "kambi": 215,
         "betmgm": 240,
         "betano": 350,
@@ -6101,10 +6984,10 @@
         "bet365": 325,
         "dazn": 225,
         "draftkings": 320,
-        "kalshi": 218
+        "kalshi": 208
       },
       "Columbus Blue Jackets": {
-        "pinnacle": 7113,
+        "pinnacle": 7118,
         "fanduel": 8000,
         "kambi": 8000,
         "betmgm": 15000,
@@ -6118,7 +7001,7 @@
         "dazn": 9900
       },
       "Detroit Red Wings": {
-        "pinnacle": 30432,
+        "pinnacle": 30453,
         "fanduel": 10000,
         "kambi": 10000,
         "betmgm": 40000,
@@ -6132,7 +7015,7 @@
         "dazn": 29900
       },
       "Florida Panthers": {
-        "pinnacle": 547,
+        "pinnacle": 548,
         "fanduel": 550,
         "kambi": 500,
         "betmgm": 550,
@@ -6144,10 +7027,10 @@
         "bet365": 475,
         "dazn": 550,
         "draftkings": 500,
-        "kalshi": 574
+        "kalshi": 456
       },
       "Montreal Canadiens": {
-        "pinnacle": 817,
+        "pinnacle": 818,
         "fanduel": 1200,
         "kambi": 1100,
         "betmgm": 1000,
@@ -6162,7 +7045,7 @@
         "kalshi": 841
       },
       "New Jersey Devils": {
-        "pinnacle": 561,
+        "pinnacle": 562,
         "fanduel": 500,
         "kambi": 500,
         "betmgm": 500,
@@ -6177,7 +7060,7 @@
         "kalshi": 456
       },
       "New York Islanders": {
-        "pinnacle": 6096,
+        "pinnacle": 6101,
         "fanduel": 5000,
         "kambi": 4500,
         "betmgm": 6000,
@@ -6192,7 +7075,7 @@
         "kalshi": 3021
       },
       "New York Rangers": {
-        "pinnacle": 3557,
+        "pinnacle": 3560,
         "fanduel": 4000,
         "kambi": 3500,
         "betmgm": 5000,
@@ -6204,10 +7087,10 @@
         "bet365": 3500,
         "draftkings": 5000,
         "dazn": 4400,
-        "kalshi": 2243
+        "kalshi": 3021
       },
       "Ottawa Senators": {
-        "pinnacle": 1001,
+        "pinnacle": 1002,
         "fanduel": 850,
         "kambi": 1000,
         "betmgm": 900,
@@ -6218,11 +7101,11 @@
         "caesars": 1800,
         "bet365": 1200,
         "draftkings": 1500,
-        "dazn": 900,
+        "dazn": 850,
         "kalshi": 945
       },
       "Philadelphia Flyers": {
-        "pinnacle": 12692,
+        "pinnacle": 12701,
         "fanduel": 10000,
         "kambi": 10000,
         "betmgm": 40000,
@@ -6236,7 +7119,7 @@
         "dazn": 29900
       },
       "Pittsburgh Penguins": {
-        "pinnacle": 12692,
+        "pinnacle": 12701,
         "fanduel": 10000,
         "kambi": 10000,
         "betmgm": 20000,
@@ -6250,7 +7133,7 @@
         "dazn": 19900
       },
       "Tampa Bay Lightning": {
-        "pinnacle": 561,
+        "pinnacle": 562,
         "fanduel": 650,
         "kambi": 600,
         "betmgm": 575,
@@ -6260,12 +7143,12 @@
         "bookmaker": 362,
         "caesars": 800,
         "bet365": 550,
-        "dazn": 500,
+        "dazn": 550,
         "draftkings": 500,
         "kalshi": 529
       },
       "Toronto Maple Leafs": {
-        "pinnacle": 7113,
+        "pinnacle": 7118,
         "fanduel": 10000,
         "kambi": 10000,
         "betmgm": 12500,
@@ -6279,7 +7162,7 @@
         "dazn": 12400
       },
       "Washington Capitals": {
-        "pinnacle": 1037,
+        "pinnacle": 1038,
         "fanduel": 1500,
         "kambi": 1700,
         "betmgm": 1500,
@@ -6304,7 +7187,7 @@
         "caesars": 1500,
         "bet365": 2000,
         "betmgm": 6600,
-        "dazn": 6400,
+        "dazn": 5900,
         "draftkings": 3000,
         "kalshi": 3021
       },
@@ -6338,7 +7221,7 @@
       },
       "Colorado Avalanche": {
         "pinnacle": 424,
-        "fanduel": 430,
+        "fanduel": 400,
         "kambi": 425,
         "betano": 350,
         "betonline": 425,
@@ -6364,11 +7247,11 @@
         "betmgm": 750,
         "dazn": 700,
         "draftkings": 700,
-        "kalshi": 625
+        "kalshi": 685
       },
       "Edmonton Oilers": {
         "pinnacle": 360,
-        "fanduel": 440,
+        "fanduel": 460,
         "kambi": 400,
         "betano": 400,
         "betonline": 425,
@@ -6392,13 +7275,13 @@
         "caesars": 2000,
         "bet365": 2000,
         "betmgm": 4000,
-        "dazn": 1900,
+        "dazn": 2100,
         "draftkings": 3000,
-        "kalshi": 1241
+        "kalshi": 2243
       },
       "Minnesota Wild": {
         "pinnacle": 400,
-        "fanduel": 380,
+        "fanduel": 410,
         "kambi": 380,
         "betano": 500,
         "betonline": 400,
@@ -6422,9 +7305,9 @@
         "caesars": 7000,
         "bet365": 6500,
         "betmgm": 5000,
-        "dazn": 4400,
+        "dazn": 3900,
         "draftkings": 8000,
-        "kalshi": 2243
+        "kalshi": 3021
       },
       "San Jose Sharks": {
         "pinnacle": 12505,
@@ -6438,8 +7321,7 @@
         "bet365": 2200,
         "betmgm": 30000,
         "dazn": 24900,
-        "draftkings": 3000,
-        "kalshi": 4579
+        "draftkings": 3000
       },
       "Seattle Kraken": {
         "pinnacle": 9004,
@@ -6457,7 +7339,7 @@
       },
       "St. Louis Blues": {
         "pinnacle": 3502,
-        "fanduel": 3000,
+        "fanduel": 2700,
         "kambi": 2700,
         "betano": 4400,
         "betonline": 4500,
@@ -6472,7 +7354,7 @@
       },
       "Utah Mammoth": {
         "pinnacle": 750,
-        "fanduel": 900,
+        "fanduel": 1000,
         "kambi": 900,
         "betano": 750,
         "betonline": 900,
@@ -6483,7 +7365,7 @@
         "betmgm": 900,
         "dazn": 850,
         "draftkings": 850,
-        "kalshi": 945
+        "kalshi": 1074
       },
       "Vancouver Canucks": {
         "pinnacle": 30012,
@@ -6501,7 +7383,7 @@
       },
       "Vegas Golden Knights": {
         "pinnacle": 400,
-        "fanduel": 440,
+        "fanduel": 420,
         "kambi": 450,
         "betano": 400,
         "betonline": 500,
@@ -6516,7 +7398,7 @@
       },
       "Winnipeg Jets": {
         "pinnacle": 10004,
-        "fanduel": 5500,
+        "fanduel": 4000,
         "kambi": 5000,
         "betano": 7900,
         "betonline": 10000,
@@ -6557,12 +7439,12 @@
         "caesars": 10000,
         "bet365": 15000,
         "draftkings": 15000,
-        "dazn": 12400,
+        "dazn": 14900,
         "betano": 14900
       },
       "New York Rangers": {
         "pinnacle": 8800,
-        "fanduel": 10000,
+        "fanduel": 8000,
         "kambi": 7500,
         "betmgm": 10000,
         "betonline": 10000,
@@ -6571,7 +7453,7 @@
         "caesars": 10000,
         "bet365": 7500,
         "draftkings": 12000,
-        "dazn": 8900,
+        "dazn": 9900,
         "betano": 7400
       },
       "Ottawa Senators": {
@@ -6585,7 +7467,7 @@
         "caesars": 5000,
         "bet365": 2500,
         "draftkings": 2800,
-        "dazn": 1900,
+        "dazn": 1700,
         "betano": 2400,
         "kalshi": 2243
       },
@@ -6605,7 +7487,7 @@
       },
       "Pittsburgh Penguins": {
         "pinnacle": 26022,
-        "fanduel": 40000,
+        "fanduel": 35000,
         "kambi": 25000,
         "betmgm": 40000,
         "betonline": 40000,
@@ -6614,7 +7496,7 @@
         "caesars": 5000,
         "bet365": 7500,
         "draftkings": 12000,
-        "dazn": 29900,
+        "dazn": 49900,
         "betano": 12400
       },
       "San Jose Sharks": {
@@ -6647,7 +7529,7 @@
       },
       "St. Louis Blues": {
         "pinnacle": 9395,
-        "fanduel": 7500,
+        "fanduel": 7000,
         "kambi": 7000,
         "betmgm": 9000,
         "betonline": 10000,
@@ -6658,7 +7540,7 @@
         "draftkings": 11000,
         "dazn": 8900,
         "betano": 9900,
-        "kalshi": 3021
+        "kalshi": 4579
       },
       "Tampa Bay Lightning": {
         "pinnacle": 1260,
@@ -6671,13 +7553,13 @@
         "caesars": 1400,
         "bet365": 900,
         "draftkings": 900,
-        "dazn": 900,
+        "dazn": 1100,
         "betano": 900,
         "kalshi": 1241
       },
       "Toronto Maple Leafs": {
         "pinnacle": 14597,
-        "fanduel": 17500,
+        "fanduel": 20000,
         "kambi": 15000,
         "betmgm": 25000,
         "betonline": 12500,
@@ -6686,12 +7568,12 @@
         "caesars": 4000,
         "bet365": 3500,
         "draftkings": 4000,
-        "dazn": 29900,
+        "dazn": 24900,
         "betano": 4900
       },
       "Utah Mammoth": {
         "pinnacle": 1890,
-        "fanduel": 2000,
+        "fanduel": 2200,
         "kambi": 1800,
         "betmgm": 3000,
         "betonline": 2500,
@@ -6750,7 +7632,7 @@
       },
       "Winnipeg Jets": {
         "pinnacle": 21171,
-        "fanduel": 15000,
+        "fanduel": 10000,
         "kambi": 15000,
         "betmgm": 20000,
         "betonline": 25000,
@@ -6764,7 +7646,7 @@
       },
       "Anaheim Ducks": {
         "pinnacle": 13556,
-        "fanduel": 12500,
+        "fanduel": 10000,
         "kambi": 12500,
         "betmgm": 17500,
         "betonline": 12500,
@@ -6779,7 +7661,7 @@
       },
       "Boston Bruins": {
         "pinnacle": 3350,
-        "fanduel": 3500,
+        "fanduel": 4000,
         "kambi": 4000,
         "betmgm": 5000,
         "betonline": 4000,
@@ -6788,13 +7670,13 @@
         "caesars": 8000,
         "bet365": 6000,
         "draftkings": 3500,
-        "dazn": 4400,
+        "dazn": 3900,
         "betano": 3400,
         "kalshi": 3021
       },
       "Buffalo Sabres": {
         "pinnacle": 5229,
-        "fanduel": 6000,
+        "fanduel": 6500,
         "kambi": 6000,
         "betmgm": 6600,
         "betonline": 8000,
@@ -6831,7 +7713,7 @@
         "caesars": 800,
         "bet365": 600,
         "draftkings": 600,
-        "dazn": 400,
+        "dazn": 450,
         "betano": 600,
         "kalshi": 398
       },
@@ -6851,7 +7733,7 @@
       },
       "Colorado Avalanche": {
         "pinnacle": 911,
-        "fanduel": 950,
+        "fanduel": 850,
         "kambi": 900,
         "betmgm": 850,
         "betonline": 950,
@@ -6889,7 +7771,7 @@
         "caesars": 1400,
         "bet365": 1600,
         "draftkings": 1500,
-        "dazn": 1700,
+        "dazn": 1600,
         "betano": 1600,
         "kalshi": 1775
       },
@@ -6920,7 +7802,7 @@
         "draftkings": 750,
         "dazn": 900,
         "betano": 850,
-        "kalshi": 756
+        "kalshi": 685
       },
       "Florida Panthers": {
         "pinnacle": 1103,
@@ -6948,13 +7830,13 @@
         "caesars": 4000,
         "bet365": 4500,
         "draftkings": 7500,
-        "dazn": 4900,
+        "dazn": 5400,
         "betano": 4900,
         "kalshi": 4579
       },
       "Minnesota Wild": {
         "pinnacle": 947,
-        "fanduel": 850,
+        "fanduel": 900,
         "kambi": 850,
         "betmgm": 900,
         "betonline": 850,
@@ -6978,7 +7860,7 @@
         "caesars": 1700,
         "bet365": 2500,
         "draftkings": 2800,
-        "dazn": 2100,
+        "dazn": 2400,
         "betano": 2400,
         "kalshi": 1775
       },
@@ -6999,20 +7881,24 @@
     },
     "presidents": {
       "Colorado Avalanche": {
-        "fanduel": 1000,
+        "fanduel": 950,
         "caesars": 600,
         "bet365": 700,
         "draftkings": 900,
         "betano": 900,
-        "betmgm": 1000
+        "betmgm": 1100,
+        "kambi": 1000,
+        "dazn": 900
       },
       "Carolina Hurricanes": {
-        "fanduel": 105,
+        "fanduel": 100,
         "caesars": 350,
         "bet365": 375,
         "draftkings": 225,
         "betano": 275,
-        "betmgm": -105
+        "betmgm": -110,
+        "kambi": -112,
+        "dazn": -105
       },
       "Florida Panthers": {
         "fanduel": 4500,
@@ -7020,7 +7906,9 @@
         "bet365": 1100,
         "draftkings": 1300,
         "betano": 2100,
-        "betmgm": 4500
+        "betmgm": 5000,
+        "kambi": 4000,
+        "dazn": 4900
       },
       "Tampa Bay Lightning": {
         "fanduel": 3000,
@@ -7028,7 +7916,9 @@
         "bet365": 750,
         "draftkings": 1100,
         "betano": 700,
-        "betmgm": 2500
+        "betmgm": 2800,
+        "kambi": 2300,
+        "dazn": 2400
       },
       "Vegas Golden Knights": {
         "fanduel": 2000,
@@ -7036,39 +7926,49 @@
         "bet365": 850,
         "draftkings": 900,
         "betano": 900,
-        "betmgm": 2000
+        "betmgm": 2200,
+        "kambi": 1500,
+        "dazn": 1700
       },
       "Edmonton Oilers": {
-        "fanduel": 1200,
+        "fanduel": 1500,
         "caesars": 500,
         "bet365": 550,
         "draftkings": 500,
         "betano": 600,
-        "betmgm": 1200
+        "betmgm": 1100,
+        "kambi": 1000,
+        "dazn": 1100
       },
       "Minnesota Wild": {
-        "fanduel": 480,
+        "fanduel": 500,
         "caesars": 1300,
         "bet365": 1200,
         "draftkings": 1000,
         "betano": 750,
-        "betmgm": 450
+        "betmgm": 475,
+        "kambi": 450,
+        "dazn": 500
       },
       "Dallas Stars": {
-        "fanduel": 3500,
+        "fanduel": 3300,
         "caesars": 2200,
         "bet365": 2000,
         "draftkings": 3000,
         "betano": 2100,
-        "betmgm": 3000
+        "betmgm": 3500,
+        "kambi": 3300,
+        "dazn": 4400
       },
       "Washington Capitals": {
-        "fanduel": 20000,
+        "fanduel": 22500,
         "caesars": 1200,
         "bet365": 1200,
         "draftkings": 1400,
         "betano": 2400,
-        "betmgm": 25000
+        "betmgm": 17500,
+        "kambi": 20000,
+        "dazn": 29900
       },
       "Ottawa Senators": {
         "fanduel": 2700,
@@ -7076,7 +7976,9 @@
         "bet365": 2500,
         "draftkings": 5500,
         "betano": 3900,
-        "betmgm": 3000
+        "betmgm": 2800,
+        "kambi": 3300,
+        "dazn": 2900
       },
       "Montreal Canadiens": {
         "fanduel": 20000,
@@ -7084,36 +7986,45 @@
         "bet365": 3500,
         "draftkings": 3000,
         "betano": 2400,
-        "betmgm": 15000
+        "betmgm": 10000,
+        "kambi": 15000,
+        "dazn": 29900
       },
       "Buffalo Sabres": {
         "caesars": 5000,
         "bet365": 4500,
         "draftkings": 7000,
         "betano": 7900,
-        "betmgm": 50000
+        "betmgm": 40000,
+        "kambi": 30000,
+        "dazn": 99900
       },
       "Anaheim Ducks": {
         "caesars": 6000,
         "bet365": 10000,
         "draftkings": 50000,
         "betano": 29900,
-        "betmgm": 100000
+        "kambi": 75000,
+        "dazn": 99900
       },
       "New Jersey Devils": {
-        "fanduel": 600,
+        "fanduel": 550,
         "caesars": 4500,
         "bet365": 3500,
         "draftkings": 1300,
         "betano": 850,
-        "betmgm": 700
+        "betmgm": 650,
+        "kambi": 650,
+        "dazn": 600
       },
       "Los Angeles Kings": {
         "caesars": 20000,
         "bet365": 10000,
         "draftkings": 35000,
         "betano": 29900,
-        "betmgm": 100000
+        "betmgm": 50000,
+        "kambi": 50000,
+        "dazn": 99900
       },
       "Utah Mammoth": {
         "fanduel": 17500,
@@ -7121,65 +8032,84 @@
         "bet365": 1400,
         "draftkings": 2500,
         "betano": 2900,
-        "betmgm": 25000
+        "betmgm": 12500,
+        "kambi": 15000,
+        "dazn": 24900
       },
       "Columbus Blue Jackets": {
         "caesars": 20000,
         "bet365": 20000,
         "draftkings": 50000,
         "betano": 49900,
-        "betmgm": 100000
+        "kambi": 75000,
+        "dazn": 99900
       },
       "Toronto Maple Leafs": {
         "caesars": 6000,
         "bet365": 6500,
         "draftkings": 15000,
-        "betano": 29900
+        "betano": 29900,
+        "kambi": 50000,
+        "dazn": 99900
       },
       "Philadelphia Flyers": {
         "caesars": 50000,
         "bet365": 30000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 75000,
+        "dazn": 99900
       },
       "San Jose Sharks": {
         "caesars": 7500,
         "bet365": 10000,
         "draftkings": 40000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 75000,
+        "dazn": 99900
       },
       "Pittsburgh Penguins": {
         "caesars": 20000,
         "bet365": 20000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 75000,
+        "dazn": 99900
       },
       "Winnipeg Jets": {
         "caesars": 25000,
         "bet365": 20000,
         "draftkings": 50000,
         "betano": 49900,
-        "betmgm": 100000
+        "betmgm": 100000,
+        "kambi": 50000,
+        "dazn": 99900
       },
       "New York Islanders": {
         "caesars": 25000,
         "bet365": 25000,
         "draftkings": 45000,
         "betano": 49900,
-        "betmgm": 100000
+        "betmgm": 75000,
+        "kambi": 50000,
+        "dazn": 99900
       },
       "Detroit Red Wings": {
         "caesars": 50000,
         "bet365": 35000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 100000,
+        "dazn": 99900
       },
       "New York Rangers": {
         "caesars": 10000,
         "bet365": 10000,
         "draftkings": 30000,
         "betano": 24900,
-        "betmgm": 100000
+        "betmgm": 75000,
+        "kambi": 40000,
+        "dazn": 99900
       },
       "Boston Bruins": {
         "fanduel": 15000,
@@ -7187,117 +8117,145 @@
         "bet365": 6000,
         "draftkings": 4000,
         "betano": 3400,
-        "betmgm": 20000
+        "betmgm": 17500,
+        "kambi": 15000,
+        "dazn": 29900
       },
       "St. Louis Blues": {
         "caesars": 25000,
         "bet365": 25000,
         "draftkings": 50000,
         "betano": 49900,
-        "betmgm": 20000
+        "betmgm": 30000,
+        "kambi": 25000,
+        "dazn": 99900
       },
       "Nashville Predators": {
         "caesars": 30000,
         "bet365": 25000,
         "draftkings": 50000,
         "betano": 29900,
-        "betmgm": 20000
+        "betmgm": 25000,
+        "kambi": 20000,
+        "dazn": 99900
       },
       "Chicago Blackhawks": {
         "caesars": 50000,
         "bet365": 40000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 150000,
+        "dazn": 19900
       },
       "Seattle Kraken": {
         "caesars": 50000,
         "bet365": 25000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 75000,
+        "dazn": 99900
       },
       "Calgary Flames": {
         "caesars": 50000,
         "bet365": 50000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 100000,
+        "dazn": 99900
       },
       "Vancouver Canucks": {
         "caesars": 50000,
         "bet365": 50000,
         "draftkings": 50000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 250000,
+        "dazn": 49900
       }
     },
     "division": {
       "Florida Panthers": {
-        "betmgm": 340,
-        "betonline": 325,
+        "betmgm": 350,
+        "betonline": 350,
         "caesars": 260,
         "bet365": 260,
         "circa": 285,
         "draftkings": 270,
         "betano": 500,
-        "fanduel": 320
+        "fanduel": 320,
+        "kambi": 325,
+        "dazn": 300
       },
       "Tampa Bay Lightning": {
         "betmgm": 200,
-        "betonline": 180,
+        "betonline": 205,
         "caesars": 170,
         "bet365": 160,
         "circa": 165,
         "draftkings": 210,
         "betano": 150,
-        "fanduel": 200
+        "fanduel": 210,
+        "kambi": 190,
+        "dazn": 185
       },
       "Montreal Canadiens": {
         "betmgm": 900,
-        "betonline": 650,
+        "betonline": 900,
         "caesars": 800,
         "bet365": 900,
         "circa": 575,
         "draftkings": 550,
         "betano": 450,
-        "fanduel": 950
+        "fanduel": 950,
+        "kambi": 900,
+        "dazn": 900
       },
       "Buffalo Sabres": {
         "betmgm": 4000,
-        "betonline": 3000,
+        "betonline": 4000,
         "caesars": 1200,
         "bet365": 1000,
         "circa": 1300,
         "draftkings": 950,
         "betano": 1300,
-        "fanduel": 3500
+        "fanduel": 4000,
+        "kambi": 3500,
+        "dazn": 3900
       },
       "Toronto Maple Leafs": {
-        "betmgm": 50000,
-        "betonline": 30000,
+        "betmgm": 40000,
+        "betonline": 40000,
         "caesars": 1200,
         "bet365": 1200,
         "circa": 2400,
         "draftkings": 1500,
         "betano": 2900,
-        "fanduel": 25000
+        "fanduel": 25000,
+        "kambi": 25000,
+        "dazn": 29900
       },
       "Ottawa Senators": {
-        "betmgm": 195,
-        "betonline": 300,
+        "betmgm": 190,
+        "betonline": 200,
         "caesars": 600,
         "bet365": 650,
         "circa": 700,
         "draftkings": 900,
         "betano": 700,
-        "fanduel": 185
+        "fanduel": 190,
+        "kambi": 190,
+        "dazn": 200
       },
       "Detroit Red Wings": {
         "betmgm": 75000,
-        "betonline": 50000,
+        "betonline": 75000,
         "caesars": 15000,
         "bet365": 10000,
         "circa": 6400,
         "draftkings": 16000,
         "betano": 19900,
-        "fanduel": 50000
+        "fanduel": 50000,
+        "kambi": 50000,
+        "dazn": 49900
       },
       "Boston Bruins": {
         "betmgm": 1300,
@@ -7307,84 +8265,93 @@
         "circa": 1250,
         "draftkings": 750,
         "betano": 550,
-        "fanduel": 1000
+        "fanduel": 950,
+        "kambi": 900,
+        "dazn": 1100
       },
       "Colorado Avalanche": {
-        "betonline": 230,
+        "betonline": 200,
         "caesars": 165,
         "bet365": 180,
         "circa": 185,
         "draftkings": 170,
         "betano": 200,
-        "betmgm": 210,
-        "fanduel": 200,
-        "kambi": 215
+        "betmgm": 190,
+        "fanduel": 185,
+        "kambi": 215,
+        "dazn": 185
       },
       "Minnesota Wild": {
-        "betonline": -120,
+        "betonline": -125,
         "caesars": 300,
         "bet365": 250,
         "circa": 155,
         "draftkings": 175,
         "betano": 155,
-        "betmgm": -135,
-        "fanduel": -135,
-        "kambi": -155
+        "betmgm": -125,
+        "fanduel": -125,
+        "kambi": -155,
+        "dazn": -125
       },
       "Dallas Stars": {
-        "betonline": 600,
+        "betonline": 750,
         "caesars": 425,
         "bet365": 425,
         "circa": 425,
         "draftkings": 450,
         "betano": 400,
-        "betmgm": 700,
-        "fanduel": 650,
-        "kambi": 600
+        "betmgm": 675,
+        "fanduel": 600,
+        "kambi": 600,
+        "dazn": 650
       },
       "Utah Mammoth": {
-        "betonline": 2500,
+        "betonline": 2800,
         "caesars": 300,
         "bet365": 325,
         "circa": 595,
         "draftkings": 500,
         "betano": 500,
-        "betmgm": 2500,
-        "fanduel": 2500,
-        "kambi": 2300
+        "betmgm": 2800,
+        "fanduel": 2700,
+        "kambi": 2300,
+        "dazn": 2400
       },
       "Winnipeg Jets": {
-        "betonline": 15000,
+        "betonline": 25000,
         "caesars": 4000,
         "bet365": 3500,
         "circa": 19500,
         "draftkings": 15000,
         "betano": 14900,
-        "betmgm": 20000,
+        "betmgm": 30000,
         "fanduel": 17500,
-        "kambi": 12500
+        "kambi": 12500,
+        "dazn": 29900
       },
       "St. Louis Blues": {
-        "betonline": 6600,
+        "betonline": 7500,
         "caesars": 4000,
         "bet365": 4000,
         "circa": 7000,
         "draftkings": 3500,
         "betano": 6400,
         "betmgm": 6600,
-        "fanduel": 6000,
-        "kambi": 5000
+        "fanduel": 5000,
+        "kambi": 5000,
+        "dazn": 6400
       },
       "Nashville Predators": {
-        "betonline": 4500,
+        "betonline": 5500,
         "caesars": 6000,
         "bet365": 4000,
         "circa": 7000,
         "draftkings": 8000,
         "betano": 4400,
         "betmgm": 6000,
-        "fanduel": 4500,
-        "kambi": 4500
+        "fanduel": 5500,
+        "kambi": 4500,
+        "dazn": 6400
       },
       "Chicago Blackhawks": {
         "betonline": 50000,
@@ -7395,37 +8362,44 @@
         "betano": 49900,
         "betmgm": 75000,
         "fanduel": 50000,
-        "kambi": 50000
+        "kambi": 50000,
+        "dazn": 49900
       },
       "Carolina Hurricanes": {
-        "fanduel": -310,
+        "fanduel": -320,
         "betmgm": -325,
-        "betonline": -350,
+        "betonline": -300,
         "caesars": -150,
         "bet365": -150,
         "circa": -280,
         "draftkings": -190,
-        "betano": -154
+        "betano": -154,
+        "kambi": -455,
+        "dazn": -303
       },
       "Washington Capitals": {
-        "fanduel": 6000,
+        "fanduel": 5500,
         "betmgm": 6600,
-        "betonline": 6000,
+        "betonline": 7500,
         "caesars": 275,
         "bet365": 290,
         "circa": 655,
         "draftkings": 475,
-        "betano": 600
+        "betano": 600,
+        "kambi": 5500,
+        "dazn": 6400
       },
       "New Jersey Devils": {
-        "fanduel": 230,
-        "betmgm": 240,
-        "betonline": 275,
+        "fanduel": 240,
+        "betmgm": 250,
+        "betonline": 230,
         "caesars": 700,
         "bet365": 700,
         "circa": 425,
         "draftkings": 330,
-        "betano": 225
+        "betano": 225,
+        "kambi": 225,
+        "dazn": 225
       },
       "Columbus Blue Jackets": {
         "fanduel": 50000,
@@ -7435,116 +8409,132 @@
         "bet365": 2800,
         "circa": 12500,
         "draftkings": 7500,
-        "betano": 6900
+        "betano": 6900,
+        "kambi": 50000,
+        "dazn": 49900
       },
       "Philadelphia Flyers": {
         "fanduel": 50000,
-        "betmgm": 75000,
+        "betmgm": 100000,
         "betonline": 75000,
         "caesars": 10000,
         "bet365": 7500,
         "circa": 33500,
         "draftkings": 20000,
-        "betano": 49900
+        "betano": 49900,
+        "kambi": 50000,
+        "dazn": 49900
       },
       "Pittsburgh Penguins": {
         "fanduel": 50000,
-        "betmgm": 100000,
-        "betonline": 75000,
+        "betmgm": 75000,
+        "betonline": 100000,
         "caesars": 3500,
         "bet365": 3300,
         "circa": 12500,
         "draftkings": 8000,
-        "betano": 9900
+        "betano": 9900,
+        "kambi": 50000,
+        "dazn": 49900
       },
       "New York Islanders": {
         "fanduel": 20000,
-        "betmgm": 15000,
-        "betonline": 15000,
+        "betmgm": 30000,
+        "betonline": 20000,
         "caesars": 4000,
         "bet365": 3300,
         "circa": 7600,
         "draftkings": 7000,
-        "betano": 9900
+        "betano": 9900,
+        "kambi": 20000,
+        "dazn": 29900
       },
       "New York Rangers": {
         "fanduel": 22500,
-        "betmgm": 15000,
-        "betonline": 15000,
+        "betmgm": 30000,
+        "betonline": 25000,
         "caesars": 2000,
         "bet365": 1600,
         "circa": 13500,
         "draftkings": 4500,
-        "betano": 3400
+        "betano": 3400,
+        "kambi": 20000,
+        "dazn": 29900
       },
       "Edmonton Oilers": {
-        "betmgm": -155,
-        "betonline": -160,
+        "betmgm": -150,
+        "betonline": -155,
         "caesars": -105,
         "bet365": -115,
         "circa": -200,
         "draftkings": -165,
         "betano": -125,
-        "fanduel": -165,
-        "kambi": -195
+        "fanduel": -150,
+        "kambi": -195,
+        "dazn": -154
       },
       "Vegas Golden Knights": {
-        "betmgm": 120,
-        "betonline": 140,
+        "betmgm": 125,
+        "betonline": 135,
         "caesars": 135,
         "bet365": 155,
         "circa": 196,
         "draftkings": 165,
         "betano": 120,
-        "fanduel": 125,
-        "kambi": 125
+        "fanduel": 115,
+        "kambi": 125,
+        "dazn": 125
       },
       "Los Angeles Kings": {
-        "betmgm": 4500,
-        "betonline": 6600,
+        "betmgm": 5000,
+        "betonline": 4500,
         "caesars": 2000,
         "bet365": 1500,
         "circa": 4100,
         "draftkings": 2200,
         "betano": 2400,
         "fanduel": 3500,
-        "kambi": 3000
+        "kambi": 3000,
+        "dazn": 3900
       },
       "Anaheim Ducks": {
-        "betmgm": 20000,
-        "betonline": 12500,
+        "betmgm": 15000,
+        "betonline": 15000,
         "caesars": 1500,
         "bet365": 1400,
         "circa": 4500,
         "draftkings": 3000,
         "betano": 2100,
         "fanduel": 10000,
-        "kambi": 10000
+        "kambi": 10000,
+        "dazn": 19900
       },
       "San Jose Sharks": {
-        "betmgm": 50000,
-        "betonline": 17500,
+        "betmgm": 40000,
+        "betonline": 50000,
         "caesars": 1400,
         "bet365": 1500,
         "circa": 4500,
         "draftkings": 3000,
         "betano": 9900,
         "fanduel": 50000,
-        "kambi": 25000
+        "kambi": 25000,
+        "dazn": 49900
       },
       "Seattle Kraken": {
         "betmgm": 15000,
-        "betonline": 8000,
+        "betonline": 12500,
         "caesars": 4500,
         "bet365": 3500,
         "circa": 4000,
         "draftkings": 5000,
         "betano": 5400,
         "fanduel": 15000,
-        "kambi": 12500
+        "kambi": 12500,
+        "dazn": 24900
       },
       "Calgary Flames": {
-        "betmgm": 75000,
+        "betmgm": 50000,
         "betonline": 50000,
         "caesars": 50000,
         "bet365": 50000,
@@ -7552,7 +8542,8 @@
         "draftkings": 45000,
         "betano": 29900,
         "fanduel": 50000,
-        "kambi": 35000
+        "kambi": 35000,
+        "dazn": 49900
       },
       "Vancouver Canucks": {
         "betmgm": 100000,
@@ -7563,101 +8554,115 @@
         "draftkings": 50000,
         "betano": 49900,
         "fanduel": 50000,
-        "kambi": 100000
+        "kambi": 100000,
+        "dazn": 49900
       }
     },
     "worst": {
       "Vancouver Canucks": {
-        "fanduel": -550,
+        "fanduel": -600,
         "circa": 205,
         "caesars": 185,
-        "betmgm": -625
+        "betmgm": -600,
+        "dazn": -556
       },
       "Calgary Flames": {
-        "fanduel": 1900,
+        "fanduel": 2000,
         "circa": 240,
         "caesars": 165,
-        "betmgm": 2000
+        "betmgm": 2000,
+        "dazn": 1900
       },
       "Seattle Kraken": {
         "fanduel": 10000,
         "circa": 725,
         "caesars": 2800,
-        "betmgm": 8000
+        "betmgm": 6600,
+        "dazn": 9900
       },
       "Chicago Blackhawks": {
-        "fanduel": 800,
+        "fanduel": 850,
         "circa": 680,
         "caesars": 650,
-        "betmgm": 800
+        "betmgm": 950,
+        "dazn": 800
       },
       "Winnipeg Jets": {
         "circa": 3500,
         "caesars": 3500,
-        "betmgm": 25000
+        "betmgm": 15000
       },
       "St. Louis Blues": {
         "circa": 6000,
         "caesars": 4000,
-        "betmgm": 50000
+        "betmgm": 30000
       },
       "Nashville Predators": {
         "circa": 2800,
-        "caesars": 2000
+        "caesars": 2000,
+        "betmgm": 40000
       },
       "Boston Bruins": {
         "circa": 4500,
-        "caesars": 10000
+        "caesars": 10000,
+        "betmgm": 50000
       },
       "Detroit Red Wings": {
         "fanduel": 2700,
         "circa": 4500,
         "caesars": 1600,
-        "betmgm": 2200
+        "betmgm": 2500,
+        "dazn": 2900
       },
       "New York Islanders": {
         "circa": 4000,
         "caesars": 3000,
-        "betmgm": 25000
+        "betmgm": 20000
       },
       "Pittsburgh Penguins": {
-        "fanduel": 5500,
+        "fanduel": 6000,
         "circa": 2000,
         "caesars": 3000,
-        "betmgm": 4500
+        "betmgm": 4000,
+        "dazn": 5400
       },
       "New York Rangers": {
         "circa": 8200,
         "caesars": 5000,
-        "betmgm": 25000
+        "betmgm": 17500
       },
       "San Jose Sharks": {
-        "fanduel": 4000,
+        "fanduel": 4500,
         "circa": 5000,
         "caesars": 5000,
-        "betmgm": 4500
+        "betmgm": 4000,
+        "dazn": 3900
       },
       "Columbus Blue Jackets": {
         "fanduel": 20000,
         "circa": 8200,
         "caesars": 3000,
-        "betmgm": 10000
+        "betmgm": 10000,
+        "dazn": 19900
       },
       "Philadelphia Flyers": {
-        "fanduel": 4500,
+        "fanduel": 5500,
         "circa": 5500,
         "caesars": 1600,
-        "betmgm": 4000
+        "betmgm": 3500,
+        "dazn": 4400
       },
       "Anaheim Ducks": {
-        "fanduel": 22500,
+        "fanduel": 25000,
         "circa": 5000,
         "caesars": 4000,
-        "betmgm": 8000
+        "betmgm": 10000,
+        "dazn": 24900
       },
       "Utah Mammoth": {
         "circa": 22500,
-        "caesars": 15000
+        "caesars": 15000,
+        "betmgm": 75000
       },
       "Ottawa Senators": {
         "circa": 25000,
@@ -7666,19 +8671,21 @@
       "Buffalo Sabres": {
         "circa": 3500,
         "caesars": 7500,
-        "betmgm": 50000
+        "betmgm": 25000
       },
       "Los Angeles Kings": {
         "fanduel": 40000,
         "circa": 12000,
         "caesars": 3500,
-        "betmgm": 50000
+        "betmgm": 20000,
+        "dazn": 49900
       },
       "Toronto Maple Leafs": {
         "fanduel": 10000,
         "circa": 6500,
         "caesars": 7500,
-        "betmgm": 8000
+        "betmgm": 6600,
+        "dazn": 9900
       },
       "New Jersey Devils": {
         "circa": 12000,
@@ -7686,7 +8693,8 @@
       },
       "Montreal Canadiens": {
         "circa": 20000,
-        "caesars": 10000
+        "caesars": 10000,
+        "betmgm": 75000
       },
       "Dallas Stars": {
         "circa": 50000,
@@ -7702,7 +8710,8 @@
       },
       "Washington Capitals": {
         "circa": 40000,
-        "caesars": 20000
+        "caesars": 20000,
+        "betmgm": 50000
       },
       "Edmonton Oilers": {
         "circa": 40000,
@@ -7727,7 +8736,7 @@
     }
   },
   "meta": {
-    "last_updated": "2026-12-08 00:32",
+    "last_updated": "2026-12-08 18:50",
     "book_updated": {
       "dazn": "2026-12-08",
       "fanduel": "2026-12-08",
@@ -7785,7 +8794,8 @@
         "bet365": -130,
         "betano": -125,
         "draftkings": -115,
-        "fanduel": -132
+        "fanduel": -130,
+        "dazn": -143
       },
       "Western Conference": {
         "betmgm": 110,
@@ -7794,7 +8804,8 @@
         "bet365": 100,
         "betano": -105,
         "draftkings": -115,
-        "fanduel": 114
+        "fanduel": 110,
+        "dazn": 108
       }
     },
     "div": {
@@ -7806,7 +8817,8 @@
         "betano": 250,
         "circa": 198,
         "draftkings": 215,
-        "fanduel": 260
+        "fanduel": 270,
+        "dazn": 250
       },
       "Central Division": {
         "betmgm": 240,
@@ -7816,7 +8828,8 @@
         "betano": 225,
         "circa": 240,
         "draftkings": 275,
-        "fanduel": 220
+        "fanduel": 220,
+        "dazn": 225
       },
       "Pacific Division": {
         "betmgm": 400,
@@ -7826,7 +8839,8 @@
         "betano": 350,
         "circa": 370,
         "draftkings": 300,
-        "fanduel": 420
+        "fanduel": 410,
+        "dazn": 400
       },
       "Metropolitan Division": {
         "betmgm": 230,
@@ -7836,14 +8850,15 @@
         "betano": 250,
         "circa": 290,
         "draftkings": 280,
-        "fanduel": 200
+        "fanduel": 200,
+        "dazn": 195
       }
     },
     "state": {
       "Any Other State/Province": {
         "betmgm": -295,
         "draftkings": -175,
-        "fanduel": -280
+        "fanduel": -290
       },
       "Florida": {
         "betmgm": 525,
@@ -10945,140 +11960,138 @@
   "liq": {
     "cup": {
       "Washington Capitals": {
-        "kalshi": 145481
+        "kalshi": 246031
       },
       "Colorado Avalanche": {
-        "kalshi": 161459
+        "kalshi": 161738
       },
       "Tampa Bay Lightning": {
-        "kalshi": 309318
+        "kalshi": 312700
       },
       "Ottawa Senators": {
-        "kalshi": 18067
+        "kalshi": 9239
       },
       "Los Angeles Kings": {
-        "kalshi": 276951
+        "kalshi": 276654
       },
       "Pittsburgh Penguins": {},
       "New York Rangers": {},
       "Columbus Blue Jackets": {},
       "New Jersey Devils": {
-        "kalshi": 304418
+        "kalshi": 303192
       },
       "Montreal Canadiens": {
-        "kalshi": 85395
+        "kalshi": 132075
       },
       "Edmonton Oilers": {
-        "kalshi": 83314
+        "kalshi": 84705
       },
       "Vegas Golden Knights": {
-        "kalshi": 162766
+        "kalshi": 164011
       },
       "Florida Panthers": {
-        "kalshi": 124609
+        "kalshi": 159420
       },
       "Carolina Hurricanes": {
-        "kalshi": 80774
+        "kalshi": 80993
       },
       "San Jose Sharks": {},
       "Anaheim Ducks": {
-        "kalshi": 241701
+        "kalshi": 242086
       },
       "Toronto Maple Leafs": {},
       "Minnesota Wild": {
-        "kalshi": 12494
+        "kalshi": 117987
       },
       "Buffalo Sabres": {},
       "Dallas Stars": {
-        "kalshi": 75386
+        "kalshi": 181539
       },
       "Philadelphia Flyers": {},
       "Utah Mammoth": {
-        "kalshi": 181862
+        "kalshi": 181925
       },
       "Boston Bruins": {
-        "kalshi": 168477
+        "kalshi": 169040
       },
       "St. Louis Blues": {
-        "kalshi": 111531
+        "kalshi": 619
       }
     },
     "conference": {
       "Dallas Stars": {
-        "kalshi": 3402
+        "kalshi": 5683
       },
       "Winnipeg Jets": {
-        "kalshi": 1496
+        "kalshi": 2390
       },
       "Vegas Golden Knights": {
-        "kalshi": 3499
+        "kalshi": 4666
       },
       "Nashville Predators": {
-        "kalshi": 4599
+        "kalshi": 4692
       },
       "Utah Mammoth": {
-        "kalshi": 4222
+        "kalshi": 3600
       },
       "Seattle Kraken": {},
       "St. Louis Blues": {
-        "kalshi": 495
+        "kalshi": 545
       },
       "Minnesota Wild": {
-        "kalshi": 30712
+        "kalshi": 30609
       },
       "Los Angeles Kings": {
-        "kalshi": 396
+        "kalshi": 417
       },
       "Anaheim Ducks": {
-        "kalshi": 5635
+        "kalshi": 5772
       },
-      "San Jose Sharks": {
-        "kalshi": 5146
-      },
+      "San Jose Sharks": {},
       "Chicago Blackhawks": {},
       "Colorado Avalanche": {
-        "kalshi": 3544
+        "kalshi": 5612
       },
       "Edmonton Oilers": {
-        "kalshi": 3385
+        "kalshi": 3285
       },
       "Toronto Maple Leafs": {},
       "Ottawa Senators": {
-        "kalshi": 3483
+        "kalshi": 3368
       },
       "Montreal Canadiens": {
-        "kalshi": 712
+        "kalshi": 568
       },
       "Carolina Hurricanes": {
-        "kalshi": 3443
+        "kalshi": 3292
       },
       "New Jersey Devils": {
-        "kalshi": 3050
+        "kalshi": 3031
       },
       "Florida Panthers": {
-        "kalshi": 3419
+        "kalshi": 3453
       },
       "New York Islanders": {
-        "kalshi": 7606
+        "kalshi": 7596
       },
       "Detroit Red Wings": {},
       "Tampa Bay Lightning": {
-        "kalshi": 449
+        "kalshi": 3493
       },
       "Philadelphia Flyers": {},
       "Buffalo Sabres": {
-        "kalshi": 495
+        "kalshi": 308
       },
       "New York Rangers": {
-        "kalshi": 413
+        "kalshi": 361
       },
       "Boston Bruins": {
-        "kalshi": 370
+        "kalshi": 352
       },
       "Columbus Blue Jackets": {},
       "Pittsburgh Penguins": {},
       "Washington Capitals": {
-        "kalshi": 380
+        "kalshi": 404
       }
     },
     "hart": {
@@ -11089,20 +12102,20 @@
         "kalshi": 1131
       },
       "Auston Matthews": {
-        "kalshi": 316
+        "kalshi": 300
       },
       "Nathan MacKinnon": {},
       "Quinn Hughes": {
         "kalshi": 553
       },
       "Connor McDavid": {
-        "kalshi": 889
+        "kalshi": 820
       },
       "Nikita Kucherov": {
-        "kalshi": 409
+        "kalshi": 382
       },
       "Kirill Kaprizov": {
-        "kalshi": 388
+        "kalshi": 325
       },
       "Connor Bedard": {},
       "Alexis Lafreniere": {},
@@ -11110,7 +12123,7 @@
         "kalshi": 602
       },
       "Macklin Celebrini": {
-        "kalshi": 349
+        "kalshi": 346
       },
       "Sidney Crosby": {},
       "Matthew Tkachuk": {
